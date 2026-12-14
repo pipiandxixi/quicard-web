@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ebbcard — Flashcards, reviewed before you forget</title>
+<meta name="description" content="Ebbcard is an Anki-compatible flashcard app for iPhone. Open shared decks exactly as they were made, make cards fast on your phone, and review with FSRS.">
+<meta name="theme-color" content="#11131a">
+<meta property="og:title" content="Ebbcard">
+<meta property="og:description" content="Anki-compatible flashcards for iPhone. Coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ebbcard.com/">
+<style>
+:root{
+  --bg:#11131a; --surface:#1d1f27; --ink:#e2e2ec; --muted:#9a9cab;
+  --accent:#bdc2ff; --accent-ink:#11131a; --line:rgba(255,255,255,.09);
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f4f5f8; --surface:#ffffff; --ink:#1b1d27; --muted:#5d6070;
+    --accent:#4f5bd5; --accent-ink:#ffffff; --line:rgba(0,0,0,.09);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+.wrap{max-width:880px; margin:0 auto; padding:0 24px}
+header{padding:28px 0}
+.brand{font-weight:700; font-size:20px; letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+.hero{padding:56px 0 40px}
+h1{font-size:clamp(34px,6vw,56px); line-height:1.1; letter-spacing:-.02em; margin:0 0 20px; max-width:16em}
+.lead{font-size:clamp(18px,2.4vw,21px); color:var(--muted); max-width:34em; margin:0 0 28px}
+.badge{
+  display:inline-block; padding:8px 18px; border-radius:999px;
+  background:var(--accent); color:var(--accent-ink); font-weight:600; font-size:15px;
+}
+.features{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; padding:24px 0 8px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:22px}
+.card h2{font-size:18px; margin:0 0 8px; letter-spacing:-.01em}
+.card p{margin:0; color:var(--muted); font-size:16px}
+.name{padding:48px 0 24px}
+.name h2{font-size:24px; margin:0 0 12px; letter-spacing:-.01em}
+.name p{color:var(--muted); max-width:38em; margin:0}
+footer{border-top:1px solid var(--line); margin-top:40px; padding:24px 0 40px; color:var(--muted); font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="brand">Ebb<span>card</span></div></header>
+
+  <main>
+    <section class="hero">
+      <h1>Flip the card before the tide goes out.</h1>
+      <p class="lead">Ebbcard is a flashcard app for iPhone that works with Anki. Open shared decks exactly as their authors made them, and make new cards without wrestling with a tiny keyboard.</p>
+      <span class="badge">Coming soon</span>
+    </section>
+
+    <section class="features" aria-label="Features">
+      <div class="card">
+        <h2>Anki decks, as made</h2>
+        <p>Import .apkg decks from the community. Card templates, images, audio and cloze deletions show the way the deck author designed them.</p>
+      </div>
+      <div class="card">
+        <h2>Make cards fast</h2>
+        <p>Write the front, then the back, one step at a time. Add pictures and sounds, or photograph a page and hide the parts you want to remember.</p>
+      </div>
+      <div class="card">
+        <h2>Smart spacing</h2>
+        <p>Review with FSRS, or choose Anki's classic SM-2 for any deck. Study as planned, or cram without disturbing your schedule.</p>
+      </div>
+      <div class="card">
+        <h2>Your data stays yours</h2>
+        <p>Your decks live on your device. No account needed, and no server in the middle.</p>
+      </div>
+    </section>
+
+    <section class="name">
+      <h2>Why “Ebb”?</h2>
+      <p>In 1885 Hermann Ebbinghaus measured how quickly memories fade, and found that a well-timed review slows the fading down. Memories ebb like a tide. Ebbcard helps you bring a card back just before it goes out.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Ebbcard. Ebbcard is an independent app and is not affiliated with or endorsed by Anki.</footer>
+</div>
+</body>
+</html>
