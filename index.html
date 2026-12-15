@@ -122,7 +122,9 @@ h2{font-size:clamp(28px,4vw,38px); line-height:1.15; letter-spacing:-.02em; marg
 .legend i{display:inline-block; width:22px; height:0; border-top:3px solid var(--accent); vertical-align:middle; margin-right:8px}
 .legend i.d{border-top:2px dashed var(--muted)}
 
-footer{border-top:1px solid var(--line); margin-top:32px; padding:28px 0 44px; color:var(--muted); font-size:14px}
+footer{border-top:1px solid var(--line); margin-top:32px; padding:28px 0 44px; color:var(--muted); font-size:14px; line-height:1.8}
+footer a{text-decoration:underline; text-underline-offset:2px}
+footer a:hover{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -236,7 +238,10 @@ footer{border-top:1px solid var(--line); margin-top:32px; padding:28px 0 44px; c
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Ebbcard. Ebbcard is an independent app and is not affiliated with or endorsed by Anki.</div>
+  <div class="wrap">
+    <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a><br>
+    © 2026 Ebbcard. Ebbcard is an independent app and is not affiliated with or endorsed by Anki.
+  </div>
 </footer>
 
 <script>
