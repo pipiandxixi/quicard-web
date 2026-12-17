@@ -24,15 +24,23 @@
 <link rel="stylesheet" href="/css/legal.css">
 <link rel="stylesheet" href="/css/posts.css">
 </head>
-<body>
+<body class="posts-page">
 
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Ebbcard home"><img src="/img/apple-touch-icon.png" alt="" width="32" height="32"><span class="wm">Ebb<span class="wm-card">card</span></span></a>
-    <button class="theme" id="themeBtn" type="button" aria-label="Switch between dark and light theme">
-      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    </button>
+    <div class="right">
+      <nav aria-label="Site">
+        <a href="/#decks">Features</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/posts/">Posts</a>
+      </nav>
+      <button class="theme" id="themeBtn" type="button" aria-label="Switch between dark and light theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -40,28 +48,34 @@
   <header class="comparison-header">
     <a class="back-to-posts" href="/posts/">← All posts</a>
     <h1>9 flashcard apps for Anki decks, daily review, and exam prep</h1>
-    <p class="article-meta">Ebbcard team · <time datetime="2026-12-17">December 17, 2026</time></p>
+    <p class="article-meta">Ebbcard team · <time datetime="2026-12-17">December 17, 2026</time> · 8 min read</p>
+    <ul class="topic-tags" aria-label="Topics">
+      <li>Anki decks</li><li>.apkg import</li><li>Spaced repetition</li><li>FSRS</li><li>AI flashcards</li><li>Exam prep</li><li>Study apps for iPhone</li>
+    </ul>
     <p class="comparison-lead">Someone sends you an Anki deck with a semester’s worth of diagrams. Can you open it on your phone and still see the labels? That’s a different job from finding a vocabulary set for Friday’s quiz, or turning a lecture recording into cards before you forget what was in it.</p>
-    <div class="comparison-preview">
-      <a href="#ankimobile">
-        <img src="/img/posts/flashcard-apps-compared/ankimobile.webp" alt="" width="600" height="1067">
-        AnkiMobile
-      </a>
-      <a href="#quizlet">
-        <img src="/img/posts/flashcard-apps-compared/quizlet.webp" alt="" width="600" height="1067">
-        Quizlet
-      </a>
-      <a href="#gizmo">
-        <img src="/img/posts/flashcard-apps-compared/gizmo.webp" alt="" width="552" height="1200">
-        Gizmo
-      </a>
-    </div>
-    <nav class="comparison-nav" aria-label="In this article">
-      <a href="#anki-decks">Anki decks</a>
-      <a href="#class-sets">Class sets</a>
-      <a href="#lecture-notes">Lecture notes</a>
-      <a href="#daily-review">Daily review</a>
-      <a href="#quick-reference">Quick comparison</a>
+    <nav class="toc" aria-label="In this article">
+      <p class="toc-head">In this article</p>
+      <ol>
+        <li>
+          <a class="toc-title" href="#anki-decks"><span class="toc-num">1</span><span><b>You already have an Anki deck</b><small>Open a shared .apkg with its pictures, audio and progress.</small></span></a>
+          <div class="toc-apps"><a class="toc-app" href="#ankimobile"><img src="/img/posts/flashcard-apps-compared/ankimobile.webp" alt="" width="600" height="1067" loading="eager"><span>AnkiMobile</span></a><a class="toc-app" href="#ebbcard"><img src="/img/posts/flashcard-apps-compared/ebbcard.webp" alt="" width="552" height="1200" loading="eager"><span>Ebbcard</span></a><a class="toc-app" href="#noji"><img src="/img/posts/flashcard-apps-compared/noji.webp" alt="" width="554" height="1200" loading="eager"><span>Noji</span></a></div>
+        </li>
+        <li>
+          <a class="toc-title" href="#class-sets"><span class="toc-num">2</span><span><b>You need a class set for Friday</b><small>Find or share a ready-made set and practise it fast.</small></span></a>
+          <div class="toc-apps"><a class="toc-app" href="#quizlet"><img src="/img/posts/flashcard-apps-compared/quizlet.webp" alt="" width="600" height="1067" loading="eager"><span>Quizlet</span></a><a class="toc-app" href="#knowt"><img src="/img/posts/flashcard-apps-compared/knowt.webp" alt="" width="600" height="1067" loading="eager"><span>Knowt</span></a></div>
+        </li>
+        <li>
+          <a class="toc-title" href="#lecture-notes"><span class="toc-num">3</span><span><b>Your lecture notes still need to become cards</b><small>Turn notes, files or recordings into cards.</small></span></a>
+          <div class="toc-apps"><a class="toc-app" href="#gizmo"><img src="/img/posts/flashcard-apps-compared/gizmo.webp" alt="" width="552" height="1200" loading="eager"><span>Gizmo</span></a><a class="toc-app" href="#remnote"><img src="/img/posts/flashcard-apps-compared/remnote.webp" alt="" width="600" height="1067" loading="eager"><span>RemNote</span></a></div>
+        </li>
+        <li>
+          <a class="toc-title" href="#daily-review"><span class="toc-num">4</span><span><b>You want a routine you’ll keep next month</b><small>Review a little every day without it piling up.</small></span></a>
+          <div class="toc-apps"><a class="toc-app" href="#brainscape"><img src="/img/posts/flashcard-apps-compared/brainscape.webp" alt="" width="552" height="1200" loading="eager"><span>Brainscape</span></a><a class="toc-app" href="#mochi"><img src="/img/posts/flashcard-apps-compared/mochi.webp" alt="" width="600" height="1067" loading="eager"><span>Mochi</span></a></div>
+        </li>
+        <li class="toc-last">
+          <a class="toc-title" href="#quick-reference"><span class="toc-num">5</span><span><b>What each app costs, and what you get</b><small>Every plan and price, what’s free, and what a year of the paid plan costs.</small></span></a>
+        </li>
+      </ol>
     </nav>
     <p class="comparison-note">We make Ebbcard. We used product documentation, U.S. App Store listings, and individual reports from learners to put this guide together. We didn’t run the same hands-on tests across all nine apps.</p>
   </header>
@@ -214,25 +228,103 @@
     </div>
   </section>
 
-  <section class="comparison-section" aria-labelledby="quick-reference">
-    <h2 id="quick-reference">Nine apps at a glance</h2>
-    <p>U.S. pricing and plan terms can change. App names link back to the details and sources above.</p>
-    <table>
+  <section class="comparison-section cost-section" aria-labelledby="quick-reference">
+    <h2 id="quick-reference">What each app costs, and what you get</h2>
+    <p>U.S. prices, checked on December 17, 2026. Prices inside the iOS app can differ from the web, and some apps test several prices at once, so the price you’re shown may not match. Where an app doesn’t publish a price, we say so instead of guessing. “A year” is the cheapest listed way to have the paid plan for twelve months, before any student discount.</p>
+    <div class="table-scroll">
+    <table class="cost-table">
       <thead>
-        <tr><th scope="col">App</th><th scope="col">Where you can study</th><th scope="col">Cost to start</th></tr>
+        <tr><th scope="col">App</th><th scope="col">Model</th><th scope="col">Paid options (U.S.)</th><th scope="col">A year</th><th scope="col">Student discount</th></tr>
       </thead>
       <tbody>
-        <tr><th scope="row"><a href="#ankimobile">AnkiMobile</a></th><td>iPhone, iPad. Free desktop Anki and AnkiWeb are separate.</td><td>$24.99 once on iOS</td></tr>
-        <tr><th scope="row"><a href="#brainscape">Brainscape</a></th><td>Web, iOS, Android</td><td>Free for your own cards. Pro for more prepared content and features.</td></tr>
-        <tr><th scope="row"><a href="#ebbcard">Ebbcard</a></th><td>iPhone, Mac</td><td>Announced at $4.99 once on iPhone, free on Mac</td></tr>
-        <tr><th scope="row"><a href="#gizmo">Gizmo</a></th><td>Web, iOS, Android</td><td>Free with quiz and import limits. Paid Unlimited plan.</td></tr>
-        <tr><th scope="row"><a href="#knowt">Knowt</a></th><td>Web, iOS, Android</td><td>Free study modes on your own sets. AI limits on the free plan.</td></tr>
-        <tr><th scope="row"><a href="#mochi">Mochi</a></th><td><a href="https://www.mochi.cards/docs/getting-started/download-and-install/">Desktop, web, iOS, Android</a></td><td>Free local use. Sync with Pro.</td></tr>
-        <tr><th scope="row"><a href="#noji">Noji</a></th><td>Web, iOS, Android</td><td>Free download with in-app purchases</td></tr>
-        <tr><th scope="row"><a href="#quizlet">Quizlet</a></th><td>Web, iOS, Android</td><td>Free flashcards and limited Learn access. Paid Plus plans.</td></tr>
-        <tr><th scope="row"><a href="#remnote">RemNote</a></th><td><a href="https://www.remnote.com/download">Desktop, web, iOS, Android</a></td><td>Free notes and cards. Pro is $96 billed annually.</td></tr>
+        <tr><th scope="row"><a href="#ankimobile">AnkiMobile</a></th><td>One-time purchase</td><td>$24.99 once (iPhone, iPad)</td><td class="num">$24.99, once</td><td>None published</td></tr>
+        <tr><th scope="row"><a href="#brainscape">Brainscape</a></th><td>Free + subscription</td><td>Pro: $19.99/mo · $59.99 per 6 mo · $95.99/yr · $199.99 lifetime (in the iOS app). Web: $7.99/mo, billed yearly</td><td class="num">About $96</td><td>None published</td></tr>
+        <tr><th scope="row"><a href="#ebbcard">Ebbcard</a></th><td>One-time purchase</td><td>$4.99 once on iPhone (announced, not yet available). Mac app free</td><td class="num">$4.99, once</td><td>None</td></tr>
+        <tr><th scope="row"><a href="#gizmo">Gizmo</a></th><td>Free + subscription</td><td>Unlimited, billed weekly or yearly. Gizmo doesn’t publish prices; the U.S. App Store lists Unlimited at $8.99 to $154.99</td><td class="num">Not published</td><td>A checkout toggle; amount not published</td></tr>
+        <tr><th scope="row"><a href="#knowt">Knowt</a></th><td>Free + subscription</td><td>Ultra: $24.99/mo · $95.99/yr ($7.99/mo)</td><td class="num">$95.99</td><td>UNiDAYS: 1 month free, then 15% off</td></tr>
+        <tr><th scope="row"><a href="#mochi">Mochi</a></th><td>Free + subscription</td><td>Pro: $6/mo · $60/yr ($5/mo)</td><td class="num">$60</td><td>None published</td></tr>
+        <tr><th scope="row"><a href="#noji">Noji</a></th><td>Free + in-app purchases</td><td>Premium: no public price list. The U.S. App Store lists $4.99/mo, yearly options from $17.99 to $89.99, and $74.99 lifetime</td><td class="num">Not published</td><td>None published</td></tr>
+        <tr><th scope="row"><a href="#quizlet">Quizlet</a></th><td>Free + subscription</td><td>Plus: $35.99/yr on the web, $44.99/yr in the iOS app. Plus Unlimited: $44.99/yr</td><td class="num">$35.99 to $44.99</td><td>None published</td></tr>
+        <tr><th scope="row"><a href="#remnote">RemNote</a></th><td>Free + subscription</td><td>Pro: $10/mo · $96/yr. Pro + AI Tutor: $20/mo · $216/yr. Lifetime: $395 once</td><td class="num">$96<small>$72 with the education discount</small></td><td>25% off Pro on the web, with a school email</td></tr>
       </tbody>
     </table>
+    </div>
+
+    <h3 class="cost-sub">Free vs paid, app by app</h3>
+    <div class="cost-grid">
+      <article class="cost-card">
+        <header><h3><a href="#ankimobile">AnkiMobile</a></h3><p class="cost-year">$24.99 once</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>There’s no free iOS version. The rest of Anki is free: desktop Anki for Mac, Windows and Linux, AnkiDroid for Android, and AnkiWeb sync (a collection of up to 250&nbsp;MB, with media counted separately).</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>The full iPhone and iPad app, with no tiers or subscription. One purchase covers your devices on the same Apple ID and through Family Sharing.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: iPhone, iPad. Free: Mac, Windows, Linux, Android, web review</span><span><a href="https://apps.ankiweb.net/">Anki downloads</a> · <a href="https://docs.ankiweb.net/faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb limits</a></span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#brainscape">Brainscape</a></h3><p class="cost-year">About $96 a year</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>Unlimited cards of your own, imports, and spaced-repetition study.</li><li>Up to 2,500 cards from Brainscape’s prepared library.</li><li>Some AI card generation (the cap isn’t published). Pictures on cards need Pro.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Unlimited AI card generation.</li><li>The whole prepared library, including exam decks for the MCAT, NCLEX, bar exam and AP courses.</li><li>Pictures and sounds on cards, reversed cards, bookmarks, resetting a deck’s progress, and private decks.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: Web, iOS, Android</span><span><a href="https://www.brainscape.com/pricing">Brainscape pricing</a> · <a href="https://apps.apple.com/us/app/brainscape-study-flashcards/id442415567">U.S. App Store</a></span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#ebbcard">Ebbcard</a></h3><p class="cost-year">$4.99 once</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>The Mac app is free and does everything except text translation and read-aloud, which are iPhone-only. There’s no free iPhone version.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Everything on iPhone, with no in-app purchases: .apkg import and export, iCloud sync between iPhone and Mac, making cards from photos.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: iPhone, Mac</span><span>Our own announced pricing. Ebbcard isn’t on the App Store yet.</span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#gizmo">Gizmo</a></h3><p class="cost-year">Price not published</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>Unlimited cards and decks you make yourself.</li><li>10 hearts a day in Memorise mode: each wrong answer costs one, and at zero you wait 10 minutes.</li><li>2 AI imports a day (PDFs, videos, other apps), with a 20-minute wait between them, and 5 AI tutor sessions a day.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Unlimited hearts, hints and AI tutor sessions, and AI imports with no wait.</li><li>Unlimited renews every week or every year until you cancel.</li><li>Separately, coins ($1.99 for 1,000, $4.99 for 5,000) buy hints, streak repairs and similar extras. They don’t unlock Unlimited.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: Web, iOS, Android</span><span><a href="https://help.gizmo.ai/en/articles/15647627-what-do-i-get-with-gizmo-unlimited">Free vs Unlimited</a> · <a href="https://help.gizmo.ai/en/articles/15623061-what-are-hearts">Hearts</a> · <a href="https://apps.apple.com/us/app/gizmo-ai-tutor/id1610516671">U.S. App Store</a></span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#knowt">Knowt</a></h3><p class="cost-year">$95.99 a year</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>Every study mode on your own sets: Learn, practice tests, spaced repetition, Match.</li><li>Unlimited sets and notes, and millions of public sets.</li><li>1 AI summary a month (from a PDF, video, slides or recording), 1 full AP, SAT or ACT mock exam, and 5 practice-room sessions. With ads.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Unlimited AI summaries and notes from files and lecture recordings, AI podcasts, and a voice tutor.</li><li>Full AP, SAT and ACT prep, and no ads.</li><li>Knowt’s help center lists Ultra at $149.99 a year, and the App Store shows several Ultra prices, so the price you see may differ.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: Web, iOS, Android</span><span><a href="https://knowt.com/plans">Knowt plans</a> · <a href="https://help.knowt.com/en/articles/16905163-what-s-included-in-the-free-plan-for-students">Free plan</a> · <a href="https://help.knowt.com/en/articles/10298012-how-can-i-apply-a-unidays-promo-code">UNiDAYS</a></span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#mochi">Mochi</a></h3><p class="cost-year">$60 a year</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>Unlimited cards and decks, templates, import and export, offline on every platform.</li><li>No sync: everything stays on one device.</li><li>Small monthly allowances for AI, dictionary lookups (20), translation, text-to-speech and image search.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Sync between your devices, with 10&nbsp;GB of storage.</li><li>Publishing decks, an API, and allowances about 50 to 100 times larger.</li><li>If you stop paying, your cards stay on your device; only sync stops.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: Mac, Windows, Linux, web, iOS, Android</span><span><a href="https://mochi.cards/pricing/">Mochi pricing</a></span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#noji">Noji</a></h3><p class="cost-year">Price not published</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>Up to 50 cards a day.</li><li>Plain-text cards: pictures and formatting need Premium.</li><li>Studying needs a connection; offline study is a Premium feature.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Unlimited daily study, pictures and formatting, image occlusion.</li><li>Ready-made and custom review schedules, recorded audio, AI card generation and PDF import, offline study.</li><li>A 3-day free trial. Noji has no public pricing page; the U.S. App Store list comes from a third-party price tracker.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: Web, iOS, Android</span><span><a href="https://help.noji.io/en/articles/9658465-premium-features">Premium features</a> · <a href="https://help.noji.io/en/articles/9658473-manage-your-subscription">Subscriptions</a></span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#quizlet">Quizlet</a></h3><p class="cost-year">$35.99 to $44.99 a year</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>Make and study flashcards, Match and Quizlet Live.</li><li>A limited number of Learn and practice-test rounds (Quizlet doesn’t publish the number). With ads.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Plus: 20 rounds of Learn a month, 3 practice tests a month, 3 textbook or Q&amp;A solutions a month, no ads.</li><li>Plus Unlimited: unlimited Learn and practice tests, textbook solutions, no ads.</li><li>U.S. web prices come from third-party reports (Oct 2026): Quizlet shows prices in your local currency. iOS prices are from the U.S. App Store.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: Web, iOS, Android</span><span><a href="https://quizlet.com/upgrade">Quizlet plans</a> · <a href="https://apps.apple.com/us/app/quizlet-more-than-flashcards/id546473125">U.S. App Store</a></span></p>
+      </article>
+      <article class="cost-card">
+        <header><h3><a href="#remnote">RemNote</a></h3><p class="cost-year">$96 a year</p></header>
+        <div class="cost-cols">
+          <div><p class="cost-label">Free</p><ul><li>Unlimited notes, flashcards and synced devices.</li><li>5 image-occlusion images, 3 annotated PDFs, 1 exam in the exam scheduler.</li><li>250 AI credits a month.</li></ul></div>
+          <div><p class="cost-label">Paying adds</p><ul><li>Pro: no caps on PDFs, image occlusion or exams, and 1,000 AI credits a month.</li><li>Pro + AI Tutor: about 20,000 credits a month for the AI tutor, practice exams and lecture recording.</li><li>Lifetime ($395) keeps on-device features forever; server features and AI credits last 5 years. App Store subscriptions can cost more and don’t get the education discount.</li></ul></div>
+        </div>
+        <p class="cost-foot"><span>Runs on: Mac, Windows, Linux, web, iOS, Android</span><span><a href="https://www.remnote.com/pricing">RemNote pricing</a> · <a href="https://help.remnote.com/en/articles/6813476-how-to-get-educational-discount">Education discount</a></span></p>
+      </article>
+    </div>
     <p>Still between two apps? Take the material you’ll actually study next week and make or import ten cards in each. Review them the next day on the device you’ll use most. Before you move the rest, see what you can export and open it somewhere else.</p>
   </section>
 
