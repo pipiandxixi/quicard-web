@@ -8,6 +8,7 @@ What Ebbcard does not do: it has no AI card generation, no editor for designing 
 
 - [Home](https://ebbcard.com/): features, pricing and FAQ
 - [Flashcard app comparison (2027)](https://ebbcard.com/posts/flashcard-apps-compared/): nine flashcard apps compared on shared-deck (.apkg) support, free plans and paid prices, checked December 17, 2026. Written by the Ebbcard team; Ebbcard is one of the nine apps.
+- [How to use Ebbcard](https://ebbcard.com/how-to/): step-by-step guides with screenshots and short videos: open a shared .apkg deck, import a CSV spreadsheet, make cards with pictures and sound, read text from photos, cover diagram labels, study and plan, export and sync
 - [Posts](https://ebbcard.com/posts/)
 - [Support](https://ebbcard.com/support/): importing decks, CSV format, backups, contact
 - [CSV template](https://ebbcard.com/templates/ebbcard-cards-template.csv): Front, Back, Tags columns

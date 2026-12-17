@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use Ebbcard: import decks, CSV, making cards and studying — Ebbcard</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="description" content="Step-by-step guides with screenshots and short videos: open a shared .apkg deck, import a CSV spreadsheet, make cards with pictures and sound, read text from photos, cover diagram labels, study, export and sync.">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://ebbcard.com/how-to/">
+<meta property="og:title" content="How to use Ebbcard">
+<meta property="og:description" content="Step-by-step guides with screenshots and short videos: open a shared .apkg deck, import a CSV spreadsheet, make cards with pictures and sound, read text from photos, cover diagram labels, study, export and sync.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ebbcard.com/how-to/">
+<meta property="og:site_name" content="Ebbcard">
+<meta property="og:image" content="https://ebbcard.com/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to use Ebbcard">
+<meta name="twitter:description" content="Step-by-step guides with screenshots and short videos: open a shared .apkg deck, import a CSV spreadsheet, make cards with pictures and sound, read text from photos, cover diagram labels, study, export and sync.">
+<meta name="twitter:image" content="https://ebbcard.com/img/og-home.jpg">
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("ebb-theme"); } catch (e) {}
+  var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://ebbcard.com/how-to/",
+   "url": "https://ebbcard.com/how-to/",
+   "name": "How to use Ebbcard: import decks, CSV, making cards and studying",
+   "description": "Step-by-step guides with screenshots and short videos: open a shared .apkg deck, import a CSV spreadsheet, make cards with pictures and sound, read text from photos, cover diagram labels, study, export and sync.",
+   "dateModified": "2026-12-17",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://ebbcard.com/#org",
+    "name": "Ebbcard",
+    "url": "https://ebbcard.com/",
+    "logo": "https://ebbcard.com/img/apple-touch-icon.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://ebbcard.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How-to",
+     "item": "https://ebbcard.com/how-to/"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Open a shared deck (.apkg)",
+   "description": "Decks shared by classmates, teachers and study communities usually come as .apkg files. Ebbcard opens them with their card layouts, pictures, audio and formulas, and can keep the review progress that came with them.",
+   "url": "https://ebbcard.com/how-to/#import-deck",
+   "video": {
+    "@type": "VideoObject",
+    "name": "Open a shared deck (.apkg)",
+    "description": "Importing a Spanish deck from an .apkg file, then studying its first card",
+    "contentUrl": "https://ebbcard.com/video/how-to/import.mp4",
+    "thumbnailUrl": "https://ebbcard.com/video/how-to/import.jpg",
+    "uploadDate": "2026-12-17"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "On the Decks screen, tap + and choose Import Decks…",
+     "image": "https://ebbcard.com/img/how-to/import-1-add-menu.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Tap Choose a File and pick the .apkg. You can also open the file straight from Files, Mail, Safari or AirDrop and choose Ebbcard.",
+     "image": "https://ebbcard.com/img/how-to/import-2-guide.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Check what’s inside. If the deck includes review progress, choose whether to keep it, and what to do with notes you already have. Then tap Import.",
+     "image": "https://ebbcard.com/img/how-to/import-3-preview.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "When it says Deck Imported, tap Done.",
+     "image": "https://ebbcard.com/img/how-to/import-4-done.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "text": "Open the deck. Due today shows how many cards are waiting.",
+     "image": "https://ebbcard.com/img/how-to/import-5-deck.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "text": "Tap Study As Planned. Cards look the way their author made them.",
+     "image": "https://ebbcard.com/img/how-to/import-6-card.webp"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Make cards from a spreadsheet (CSV)",
+   "description": "If your words or questions are already in a spreadsheet, you don’t have to type them again. Save the sheet as CSV and import it: each row becomes a card.",
+   "url": "https://ebbcard.com/how-to/#csv",
+   "video": {
+    "@type": "VideoObject",
+    "name": "Make cards from a spreadsheet (CSV)",
+    "description": "Importing a CSV file: the preview, the new deck in the list, and its cards",
+    "contentUrl": "https://ebbcard.com/video/how-to/csv.mp4",
+    "thumbnailUrl": "https://ebbcard.com/video/how-to/csv.jpg",
+    "uploadDate": "2026-12-17"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Import the file like a deck: + → Import Decks… → Choose a File. The preview shows the deck name (taken from the file name, and you can change it), how the columns are split, and the first cards. Then tap Import.",
+     "image": "https://ebbcard.com/img/how-to/csv-1-preview.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "The deck is ready.",
+     "image": "https://ebbcard.com/img/how-to/csv-2-done.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "It appears in your list of decks.",
+     "image": "https://ebbcard.com/img/how-to/csv-2b-list.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "Open it to see the cards, one for each row.",
+     "image": "https://ebbcard.com/img/how-to/csv-4-cards.webp"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Make a card with a picture and a sound",
+   "description": "A new card takes two steps, front and back, and then a preview. Either side can have pictures and sounds.",
+   "url": "https://ebbcard.com/how-to/#make-card",
+   "video": {
+    "@type": "VideoObject",
+    "name": "Make a card with a picture and a sound",
+    "description": "Making a card: typing la manzana, adding a sound, then the answer with a picture of an apple, previewing and saving",
+    "contentUrl": "https://ebbcard.com/video/how-to/make-card.mp4",
+    "thumbnailUrl": "https://ebbcard.com/video/how-to/make-card.jpg",
+    "uploadDate": "2026-12-17"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Open a deck and tap +. Type the front, then add a Photo, Record a sound, or attach an Audio File. Tap Next · Back.",
+     "image": "https://ebbcard.com/img/how-to/make-1-front.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Type the answer and add a picture if it helps.",
+     "image": "https://ebbcard.com/img/how-to/make-2-back.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Tap Next · Preview to see the card as you’ll study it, then Save Card.",
+     "image": "https://ebbcard.com/img/how-to/make-3-preview.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "The card is added to the deck.",
+     "image": "https://ebbcard.com/img/how-to/make-4-saved.webp"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Turn a photo of your notes into text",
+   "description": "Ebbcard can read the text in a picture, on your iPhone, without sending it anywhere. You choose which lines to use and paste them into the card.",
+   "url": "https://ebbcard.com/how-to/#text-from-photo",
+   "video": {
+    "@type": "VideoObject",
+    "name": "Turn a photo of your notes into text",
+    "description": "Cropping a photo of notes to one line, recognising its text, copying it and pasting it into the answer",
+    "contentUrl": "https://ebbcard.com/video/how-to/text-from-photo.mp4",
+    "thumbnailUrl": "https://ebbcard.com/video/how-to/text-from-photo.jpg",
+    "uploadDate": "2026-12-17"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "In the card editor, tap Photo and take or choose a picture of your notes. Tap its thumbnail to open it full screen.",
+     "image": "https://ebbcard.com/img/how-to/ocr-1-picture.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Tap Crop and drag the corners around the lines you want.",
+     "image": "https://ebbcard.com/img/how-to/ocr-2-crop.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Tap OCR. When the text appears, tap Copy, then Done.",
+     "image": "https://ebbcard.com/img/how-to/ocr-3-recognized.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "Tap Save to keep the cropped picture, then paste the text into the field and edit it as you like.",
+     "image": "https://ebbcard.com/img/how-to/ocr-4-pasted.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "text": "Preview and save the card.",
+     "image": "https://ebbcard.com/img/how-to/ocr-5-preview.webp"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Diagrams: study and make cards with covered labels",
+   "description": "Shared decks often cover the labels on a diagram so you can name each part. Ebbcard shows those cards with their masks. To make your own, paint over the labels on one copy of the picture and put the original on the back.",
+   "url": "https://ebbcard.com/how-to/#cover-labels",
+   "video": {
+    "@type": "VideoObject",
+    "name": "Diagrams: study and make cards with covered labels",
+    "description": "Making a diagram card: painting over four labels on a cell diagram, then adding the labelled picture and the answer on the back",
+    "contentUrl": "https://ebbcard.com/video/how-to/cover-labels.mp4",
+    "thumbnailUrl": "https://ebbcard.com/video/how-to/cover-labels.jpg",
+    "uploadDate": "2026-12-17"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "In a shared deck, a covered label is the question.",
+     "image": "https://ebbcard.com/img/how-to/cover-1-question.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Show the answer to reveal it. Toggle Masks shows or hides the other covers.",
+     "image": "https://ebbcard.com/img/how-to/cover-2-answer.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "To make your own: add the diagram on the front, open it, tap Erase and paint over the labels. Undo and Clear fix mistakes. Tap Save.",
+     "image": "https://ebbcard.com/img/how-to/cover-4-erased.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "On the back, add the same picture again, labels showing, and type the answer.",
+     "image": "https://ebbcard.com/img/how-to/cover-6-back.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "text": "The preview shows the question with the labels hidden and the answer with them back.",
+     "image": "https://ebbcard.com/img/how-to/cover-7-preview.webp"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Study, set a plan, and cram before a test",
+   "description": "Ebbcard brings each card back just before you’re likely to forget it. You decide how many new cards to add each day and which days you study.",
+   "url": "https://ebbcard.com/how-to/#study",
+   "video": {
+    "@type": "VideoObject",
+    "name": "Study, set a plan, and cram before a test",
+    "description": "Studying two Japanese cards, opening the deck’s study plan, then starting Cram",
+    "contentUrl": "https://ebbcard.com/video/how-to/study.mp4",
+    "thumbnailUrl": "https://ebbcard.com/video/how-to/study.jpg",
+    "uploadDate": "2026-12-17"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Open a deck. Due today counts new cards, cards you’re learning, and reviews. Tap Study As Planned.",
+     "image": "https://ebbcard.com/img/how-to/study-1-deck.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Try to recall the answer, then tap Show Answer or the card.",
+     "image": "https://ebbcard.com/img/how-to/study-2-question.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Grade yourself: Again, Hard, Good or Easy. Each button shows when the card will come back.",
+     "image": "https://ebbcard.com/img/how-to/study-3-answer.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "In the deck’s ••• menu, Study Plan sets new cards and reviews per day, your study days, and the scheduler: FSRS or SM-2.",
+     "image": "https://ebbcard.com/img/how-to/study-4-plan.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "text": "Before a test, Cram goes through every card once without changing your schedule.",
+     "image": "https://ebbcard.com/img/how-to/study-5-cram.webp"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Export a deck, and sync iPhone and Mac",
+   "description": "Your decks aren’t locked in. Export any deck as an .apkg file, and use iCloud to keep the same library on your iPhone and Mac.",
+   "url": "https://ebbcard.com/how-to/#export-sync",
+   "video": {
+    "@type": "VideoObject",
+    "name": "Export a deck, and sync iPhone and Mac",
+    "description": "Opening a deck’s menu and choosing Export Deck",
+    "contentUrl": "https://ebbcard.com/video/how-to/export.mp4",
+    "thumbnailUrl": "https://ebbcard.com/video/how-to/export.jpg",
+    "uploadDate": "2026-12-17"
+   },
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Open the deck, tap ••• and choose Export Deck. Ebbcard makes an .apkg with the cards, their templates, pictures and sounds. Your review progress isn’t included.",
+     "image": "https://ebbcard.com/img/how-to/export-1-menu.webp"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "In the share sheet, choose Save to Files, AirDrop, Mail or another app."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/legal.css">
+<link rel="stylesheet" href="/css/posts.css">
+<link rel="stylesheet" href="/css/howto.css">
+</head>
+<body class="posts-page howto-page">
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Ebbcard home"><img src="/img/apple-touch-icon.png" alt="" width="32" height="32"><span class="wm">Ebb<span class="wm-card">card</span></span></a>
+    <div class="right">
+      <nav aria-label="Site">
+        <a href="/#decks">Features</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/how-to/" aria-current="page">How-to</a>
+        <a href="/posts/">Posts</a>
+      </nav>
+      <button class="theme" id="themeBtn" type="button" aria-label="Switch between dark and light theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="howto-main">
+  <div class="posts-hero">
+    <p class="label">How-to</p>
+    <h1>How to use Ebbcard</h1>
+    <p>Short guides for the things you’ll do most, each with a silent video and the steps as screenshots. They show the iPhone app.</p>
+  </div>
+
+  <nav class="howto-toc" aria-label="Guides">
+    <ol>
+      <li><a href="#import-deck"><span class="n">1</span><span><b>Open a shared deck (.apkg)</b><small>Open a deck someone shared with you.</small></span></a></li>
+      <li><a href="#csv"><span class="n">2</span><span><b>Make cards from a spreadsheet (CSV)</b><small>Turn a list in Excel, Numbers or Google Sheets into a deck.</small></span></a></li>
+      <li><a href="#make-card"><span class="n">3</span><span><b>Make a card with a picture and a sound</b><small>Type a card and add photos, recordings or audio files.</small></span></a></li>
+      <li><a href="#text-from-photo"><span class="n">4</span><span><b>Turn a photo of your notes into text</b><small>Crop a photo, read its text, and paste it into a card.</small></span></a></li>
+      <li><a href="#cover-labels"><span class="n">5</span><span><b>Diagrams: study and make cards with covered labels</b><small>Hide the labels on a diagram and test yourself.</small></span></a></li>
+      <li><a href="#study"><span class="n">6</span><span><b>Study, set a plan, and cram before a test</b><small>Daily review, study plans, FSRS or SM-2, and Cram.</small></span></a></li>
+      <li><a href="#export-sync"><span class="n">7</span><span><b>Export a deck, and sync iPhone and Mac</b><small>Share a deck as .apkg; keep your devices in step with iCloud.</small></span></a></li>
+    </ol>
+  </nav>
+
+  <section class="howto" id="import-deck" aria-labelledby="import-deck-h">
+    <figure class="clip">
+      <div class="phone"><video class="howto-video" src="/video/how-to/import.mp4" poster="/video/how-to/import.jpg" muted loop playsinline preload="none" aria-label="Importing a Spanish deck from an .apkg file, then studying its first card"></video></div>
+      <figcaption>Silent clip, sped up where the app is waiting.</figcaption>
+    </figure>
+    <div class="howto-body">
+      <p class="label">Step by step · 1 of 7</p>
+      <h2 id="import-deck-h">Open a shared deck (.apkg)</h2>
+      <p>Decks shared by classmates, teachers and study communities usually come as <code>.apkg</code> files. Ebbcard opens them with their card layouts, pictures, audio and formulas, and can keep the review progress that came with them.</p>
+      <ol class="steps">
+        <li class="step"><img src="/img/how-to/import-1-add-menu.webp" alt="The Decks screen with the Add menu open: New Deck and Import Decks" width="600" height="1304" loading="lazy"><p><span class="n">1</span>On the <b>Decks</b> screen, tap <b>+</b> and choose <b>Import Decks…</b></p></li>
+        <li class="step"><img src="/img/how-to/import-2-guide.webp" alt="The Import Decks page listing .apkg packages and CSV, TSV or TXT tables, with a Choose a File button" width="600" height="1304" loading="lazy"><p><span class="n">2</span>Tap <b>Choose a File</b> and pick the <code>.apkg</code>. You can also open the file straight from Files, Mail, Safari or AirDrop and choose Ebbcard.</p></li>
+        <li class="step"><img src="/img/how-to/import-3-preview.webp" alt="The import preview: the file, the deck inside, how many notes, cards, pictures and sounds, and the options" width="600" height="1304" loading="lazy"><p><span class="n">3</span>Check what’s inside. If the deck includes review progress, choose whether to keep it, and what to do with notes you already have. Then tap <b>Import</b>.</p></li>
+        <li class="step"><img src="/img/how-to/import-4-done.webp" alt="Deck Imported: 11 cards from 10 notes" width="600" height="1304" loading="lazy"><p><span class="n">4</span>When it says <b>Deck Imported</b>, tap <b>Done</b>.</p></li>
+        <li class="step"><img src="/img/how-to/import-5-deck.webp" alt="The new Spanish · Travel deck page with 11 new cards due today" width="600" height="1304" loading="lazy"><p><span class="n">5</span>Open the deck. <b>Due today</b> shows how many cards are waiting.</p></li>
+        <li class="step"><img src="/img/how-to/import-6-card.webp" alt="A card from the imported deck with its picture, translation and audio button" width="600" height="1304" loading="lazy"><p><span class="n">6</span>Tap <b>Study As Planned</b>. Cards look the way their author made them.</p></li>
+      </ol>
+      
+    </div>
+  </section>
+  <section class="howto" id="csv" aria-labelledby="csv-h">
+    <figure class="clip">
+      <div class="phone"><video class="howto-video" src="/video/how-to/csv.mp4" poster="/video/how-to/csv.jpg" muted loop playsinline preload="none" aria-label="Importing a CSV file: the preview, the new deck in the list, and its cards"></video></div>
+      <figcaption>Silent clip, sped up where the app is waiting.</figcaption>
+    </figure>
+    <div class="howto-body">
+      <p class="label">Step by step · 2 of 7</p>
+      <h2 id="csv-h">Make cards from a spreadsheet (CSV)</h2>
+      <p>If your words or questions are already in a spreadsheet, you don’t have to type them again. Save the sheet as CSV and import it: each row becomes a card.</p>
+      <ol class="steps">
+        <li class="step"><img src="/img/how-to/csv-1-preview.webp" alt="The CSV import preview: deck name, columns split by comma, first row is column names, and the first cards" width="600" height="1304" loading="lazy"><p><span class="n">1</span>Import the file like a deck: <b>+</b> → <b>Import Decks…</b> → <b>Choose a File</b>. The preview shows the deck name (taken from the file name, and you can change it), how the columns are split, and the first cards. Then tap <b>Import</b>.</p></li>
+        <li class="step"><img src="/img/how-to/csv-2-done.webp" alt="Deck Imported: 6 cards in Vocabulary" width="600" height="1304" loading="lazy"><p><span class="n">2</span>The deck is ready.</p></li>
+        <li class="step"><img src="/img/how-to/csv-2b-list.webp" alt="The Decks screen with the new Vocabulary deck at the bottom" width="600" height="1304" loading="lazy"><p><span class="n">3</span>It appears in your list of decks.</p></li>
+        <li class="step"><img src="/img/how-to/csv-4-cards.webp" alt="The Vocabulary deck’s list of cards" width="600" height="1304" loading="lazy"><p><span class="n">4</span>Open it to see the cards, one for each row.</p></li>
+      </ol>
+      <div class="format-box">
+      <h3>How the file should look</h3>
+      <div class="sheet" role="table" aria-label="Example rows">
+        <div class="sheet-row head" role="row"><span role="columnheader">Front</span><span role="columnheader">Back</span><span role="columnheader">Tags</span></div>
+        <div class="sheet-row" role="row"><span role="cell">der Hund</span><span role="cell">the dog</span><span role="cell">german animals</span></div>
+        <div class="sheet-row" role="row"><span role="cell">What is the powerhouse of the cell?</span><span role="cell">The mitochondrion</span><span role="cell">biology</span></div>
+        <div class="sheet-row" role="row"><span role="cell">The {{c1::mitochondrion}} makes most of the cell’s ATP.</span><span role="cell"></span><span role="cell">biology cloze</span></div>
+      </div>
+      <ul>
+        <li><b>One card per row:</b> the front, then the back, then tags. Tags are optional; separate several with spaces.</li>
+        <li><b>Column names:</b> a first row such as <code>Front, Back, Tags</code> is recognised and isn’t imported. <code>Question, Answer</code> and <code>Term, Definition</code> work too.</li>
+        <li><b>Separators:</b> commas, semicolons, tabs or <code>|</code>. Ebbcard works out which one the file uses, and you can change it in the preview.</li>
+        <li><b>Commas and line breaks inside a card:</b> put that field in double quotes, as spreadsheet apps do when they save CSV.</li>
+        <li><b>Fill-in-the-blank cards:</b> write <code>{{c1::…}}</code> around the hidden part of the front and leave the back empty.</li>
+        <li><b>Save as CSV UTF-8</b> so accents and other scripts come through. Rows with an empty front are skipped.</li>
+        <li><b>From another flashcard app:</b> export the deck as CSV or plain text (one card per line, a tab between front and back) and import that file.</li>
+      </ul>
+      <div class="download"><a class="button-link" href="/templates/ebbcard-cards-template.csv" download>Download the CSV template</a><p class="muted">Open it in Excel, Numbers or Google Sheets, replace the examples, and save as CSV.</p></div>
+      <p class="muted small">Ebbcard imports CSV but exports decks only as <code>.apkg</code>.</p>
+    </div>
+    </div>
+  </section>
+  <section class="howto" id="make-card" aria-labelledby="make-card-h">
+    <figure class="clip">
+      <div class="phone"><video class="howto-video" src="/video/how-to/make-card.mp4" poster="/video/how-to/make-card.jpg" muted loop playsinline preload="none" aria-label="Making a card: typing la manzana, adding a sound, then the answer with a picture of an apple, previewing and saving"></video></div>
+      <figcaption>Silent clip, sped up where the app is waiting.</figcaption>
+    </figure>
+    <div class="howto-body">
+      <p class="label">Step by step · 3 of 7</p>
+      <h2 id="make-card-h">Make a card with a picture and a sound</h2>
+      <p>A new card takes two steps, front and back, and then a preview. Either side can have pictures and sounds.</p>
+      <ol class="steps">
+        <li class="step"><img src="/img/how-to/make-1-front.webp" alt="The front of a new card: la manzana with a sound attached, and Photo, Record and Audio File buttons" width="600" height="1304" loading="lazy"><p><span class="n">1</span>Open a deck and tap <b>+</b>. Type the front, then add a <b>Photo</b>, <b>Record</b> a sound, or attach an <b>Audio File</b>. Tap <b>Next · Back</b>.</p></li>
+        <li class="step"><img src="/img/how-to/make-2-back.webp" alt="The back of the card: the apple, with a picture of an apple attached" width="600" height="1304" loading="lazy"><p><span class="n">2</span>Type the answer and add a picture if it helps.</p></li>
+        <li class="step"><img src="/img/how-to/make-3-preview.webp" alt="The preview of the finished card" width="600" height="1304" loading="lazy"><p><span class="n">3</span>Tap <b>Next · Preview</b> to see the card as you’ll study it, then <b>Save Card</b>.</p></li>
+        <li class="step"><img src="/img/how-to/make-4-saved.webp" alt="The deck page after saving, now with 12 cards" width="600" height="1304" loading="lazy"><p><span class="n">4</span>The card is added to the deck.</p></li>
+      </ol>
+      <p class="tip"><b>Fill-in-the-blank cards:</b> on the front, select a word and tap <b>Insert Blank</b>. Each blank becomes its own card; <b>Same Group</b> hides several words on the same card.</p>
+    </div>
+  </section>
+  <section class="howto" id="text-from-photo" aria-labelledby="text-from-photo-h">
+    <figure class="clip">
+      <div class="phone"><video class="howto-video" src="/video/how-to/text-from-photo.mp4" poster="/video/how-to/text-from-photo.jpg" muted loop playsinline preload="none" aria-label="Cropping a photo of notes to one line, recognising its text, copying it and pasting it into the answer"></video></div>
+      <figcaption>Silent clip, sped up where the app is waiting.</figcaption>
+    </figure>
+    <div class="howto-body">
+      <p class="label">Step by step · 4 of 7</p>
+      <h2 id="text-from-photo-h">Turn a photo of your notes into text</h2>
+      <p>Ebbcard can read the text in a picture, on your iPhone, without sending it anywhere. You choose which lines to use and paste them into the card.</p>
+      <ol class="steps">
+        <li class="step"><img src="/img/how-to/ocr-1-picture.webp" alt="A photo of handwritten-style notes about photosynthesis, open full screen with Crop, Erase and OCR tools" width="600" height="1304" loading="lazy"><p><span class="n">1</span>In the card editor, tap <b>Photo</b> and take or choose a picture of your notes. Tap its thumbnail to open it full screen.</p></li>
+        <li class="step"><img src="/img/how-to/ocr-2-crop.webp" alt="The crop box dragged around one line of the notes" width="600" height="1304" loading="lazy"><p><span class="n">2</span>Tap <b>Crop</b> and drag the corners around the lines you want.</p></li>
+        <li class="step"><img src="/img/how-to/ocr-3-recognized.webp" alt="Recognized Text: Where: the chloroplasts, inside leaf cells, with a Copy button" width="600" height="1304" loading="lazy"><p><span class="n">3</span>Tap <b>OCR</b>. When the text appears, tap <b>Copy</b>, then <b>Done</b>.</p></li>
+        <li class="step"><img src="/img/how-to/ocr-4-pasted.webp" alt="The back of the card with the recognised sentence pasted in and the cropped picture attached" width="600" height="1304" loading="lazy"><p><span class="n">4</span>Tap <b>Save</b> to keep the cropped picture, then paste the text into the field and edit it as you like.</p></li>
+        <li class="step"><img src="/img/how-to/ocr-5-preview.webp" alt="The preview: question, answer text and the cropped picture" width="600" height="1304" loading="lazy"><p><span class="n">5</span>Preview and save the card.</p></li>
+      </ol>
+      <p class="tip">Nothing is added to a card by itself: recognised text only goes where you paste it.</p>
+    </div>
+  </section>
+  <section class="howto" id="cover-labels" aria-labelledby="cover-labels-h">
+    <figure class="clip">
+      <div class="phone"><video class="howto-video" src="/video/how-to/cover-labels.mp4" poster="/video/how-to/cover-labels.jpg" muted loop playsinline preload="none" aria-label="Making a diagram card: painting over four labels on a cell diagram, then adding the labelled picture and the answer on the back"></video></div>
+      <figcaption>Silent clip, sped up where the app is waiting.</figcaption>
+    </figure>
+    <div class="howto-body">
+      <p class="label">Step by step · 5 of 7</p>
+      <h2 id="cover-labels-h">Diagrams: study and make cards with covered labels</h2>
+      <p>Shared decks often cover the labels on a diagram so you can name each part. Ebbcard shows those cards with their masks. To make your own, paint over the labels on one copy of the picture and put the original on the back.</p>
+      <ol class="steps">
+        <li class="step"><img src="/img/how-to/cover-1-question.webp" alt="A shared astronomy card: Name the planet, with the labels covered" width="600" height="1304" loading="lazy"><p><span class="n">1</span>In a shared deck, a covered label is the question.</p></li>
+        <li class="step"><img src="/img/how-to/cover-2-answer.webp" alt="The answer side: the label revealed, with a Toggle Masks button" width="600" height="1304" loading="lazy"><p><span class="n">2</span>Show the answer to reveal it. <b>Toggle Masks</b> shows or hides the other covers.</p></li>
+        <li class="step"><img src="/img/how-to/cover-4-erased.webp" alt="A cell diagram in the picture editor with its four labels painted out" width="600" height="1304" loading="lazy"><p><span class="n">3</span>To make your own: add the diagram on the front, open it, tap <b>Erase</b> and paint over the labels. <b>Undo</b> and <b>Clear</b> fix mistakes. Tap <b>Save</b>.</p></li>
+        <li class="step"><img src="/img/how-to/cover-6-back.webp" alt="The back of the card with the answer typed and the labelled diagram attached" width="600" height="1304" loading="lazy"><p><span class="n">4</span>On the back, add the same picture again, labels showing, and type the answer.</p></li>
+        <li class="step"><img src="/img/how-to/cover-7-preview.webp" alt="The preview: the question with labels hidden, then the answer with the labelled diagram" width="600" height="1304" loading="lazy"><p><span class="n">5</span>The preview shows the question with the labels hidden and the answer with them back.</p></li>
+      </ol>
+      <p class="tip">This makes a regular two-sided card that hides all the labels at once. For one label per card, make a card for each label. Ebbcard doesn’t have a separate editor for covered-label cards.</p>
+    </div>
+  </section>
+  <section class="howto" id="study" aria-labelledby="study-h">
+    <figure class="clip">
+      <div class="phone"><video class="howto-video" src="/video/how-to/study.mp4" poster="/video/how-to/study.jpg" muted loop playsinline preload="none" aria-label="Studying two Japanese cards, opening the deck’s study plan, then starting Cram"></video></div>
+      <figcaption>Silent clip, sped up where the app is waiting.</figcaption>
+    </figure>
+    <div class="howto-body">
+      <p class="label">Step by step · 6 of 7</p>
+      <h2 id="study-h">Study, set a plan, and cram before a test</h2>
+      <p>Ebbcard brings each card back just before you’re likely to forget it. You decide how many new cards to add each day and which days you study.</p>
+      <ol class="steps">
+        <li class="step"><img src="/img/how-to/study-1-deck.webp" alt="The Japanese · Everyday deck page: 8 new cards due today, Study As Planned and Cram" width="600" height="1304" loading="lazy"><p><span class="n">1</span>Open a deck. <b>Due today</b> counts new cards, cards you’re learning, and reviews. Tap <b>Study As Planned</b>.</p></li>
+        <li class="step"><img src="/img/how-to/study-2-question.webp" alt="The question side of a Japanese word card" width="600" height="1304" loading="lazy"><p><span class="n">2</span>Try to recall the answer, then tap <b>Show Answer</b> or the card.</p></li>
+        <li class="step"><img src="/img/how-to/study-3-answer.webp" alt="The answer side with Again, Hard, Good and Easy buttons, each showing when the card returns" width="600" height="1304" loading="lazy"><p><span class="n">3</span>Grade yourself: <b>Again</b>, <b>Hard</b>, <b>Good</b> or <b>Easy</b>. Each button shows when the card will come back.</p></li>
+        <li class="step"><img src="/img/how-to/study-4-plan.webp" alt="The Study Plan sheet: new cards and reviews per day, study days, and FSRS or SM-2" width="600" height="1304" loading="lazy"><p><span class="n">4</span>In the deck’s <b>•••</b> menu, <b>Study Plan</b> sets new cards and reviews per day, your study days, and the scheduler: FSRS or SM-2.</p></li>
+        <li class="step"><img src="/img/how-to/study-5-cram.webp" alt="A Cram session: 0 of 24 cards" width="600" height="1304" loading="lazy"><p><span class="n">5</span>Before a test, <b>Cram</b> goes through every card once without changing your schedule.</p></li>
+      </ol>
+      
+    </div>
+  </section>
+  <section class="howto" id="export-sync" aria-labelledby="export-sync-h">
+    <figure class="clip">
+      <div class="phone"><video class="howto-video" src="/video/how-to/export.mp4" poster="/video/how-to/export.jpg" muted loop playsinline preload="none" aria-label="Opening a deck’s menu and choosing Export Deck"></video></div>
+      <figcaption>Silent clip, sped up where the app is waiting.</figcaption>
+    </figure>
+    <div class="howto-body">
+      <p class="label">Step by step · 7 of 7</p>
+      <h2 id="export-sync-h">Export a deck, and sync iPhone and Mac</h2>
+      <p>Your decks aren’t locked in. Export any deck as an <code>.apkg</code> file, and use iCloud to keep the same library on your iPhone and Mac.</p>
+      <ol class="steps">
+        <li class="step"><img src="/img/how-to/export-1-menu.webp" alt="The deck’s menu: Rename Deck, Labels, Study Plan, Export Deck, Clear Progress, Add Subdeck" width="600" height="1304" loading="lazy"><p><span class="n">1</span>Open the deck, tap <b>•••</b> and choose <b>Export Deck</b>. Ebbcard makes an <code>.apkg</code> with the cards, their templates, pictures and sounds. Your review progress isn’t included.</p></li>
+        <li class="step no-shot"><p><span class="n">2</span>In the share sheet, choose <b>Save to Files</b>, AirDrop, Mail or another app.</p></li>
+      </ol>
+      <div class="sync-box">
+      <img src="/img/mac-library.webp" alt="Ebbcard for Mac showing the deck list and study performance" width="1440" height="900" loading="lazy">
+      <div>
+        <h3>Sync with iCloud</h3>
+        <ul>
+          <li>Sign in to iCloud on your iPhone and Mac. Ebbcard syncs decks, cards, review history, pictures and sounds to your own iCloud account a few seconds after each change.</li>
+          <li>The sync button at the top of the Decks screen shows whether everything is up to date. Tap it to sync now.</li>
+          <li>Ebbcard for Mac is free and shows the same library.</li>
+          <li>To stop syncing, turn Ebbcard off under Settings → [your name] → iCloud on iPhone, or System Settings → [your name] → iCloud on Mac.</li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <p class="howto-help">Something missing, or not working as shown? Email <a href="mailto:support@ebbcard.com">support@ebbcard.com</a>. <span class="muted">Updated <time datetime="2026-12-17">December 17, 2026</time>.</span></p>
+</main>
+
+<footer>
+  <div class="wrap"><a href="/how-to/">How-to</a> · <a href="/posts/">Posts</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a> · © 2026 Ebbcard</div>
+</footer>
+
+<script src="/js/theme.js"></script>
+<script>
+/* Play each clip only while it's on screen; respect reduced motion. */
+(function () {
+  var videos = document.querySelectorAll(".howto-video");
+  var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still || !("IntersectionObserver" in window)) {
+    videos.forEach(function (v) { v.controls = true; v.preload = "metadata"; });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.play().catch(function () { e.target.controls = true; }); }
+      else { e.target.pause(); }
+    });
+  }, { threshold: 0.4 });
+  videos.forEach(function (v) { io.observe(v); });
+})();
+</script>
+</body>
+</html>
