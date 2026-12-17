@@ -2,25 +2,83 @@
    legal.css (same variables, bar and footer; this file only adds what a
    listing/article needs: a card grid, post meta, and wider article prose). */
 
-main.posts{padding-top:48px}
-.posts-head{margin-bottom:40px}
-.posts-head h1{font-size:clamp(28px,4vw,38px); line-height:1.15; letter-spacing:-.02em; margin:0 0 10px}
-.posts-head p{color:var(--muted); margin:0; font-size:17px}
+/* ---------- Posts listing (same look as the homepage) ---------- */
+body.posts-page{--band:#151821; --glow-1:rgba(99,102,241,.32); --glow-2:rgba(45,212,191,.14)}
+:root[data-theme="light"] body.posts-page{--band:#ffffff; --glow-1:rgba(99,102,241,.2); --glow-2:rgba(45,212,191,.14)}
+.posts-page .bar .wrap{max-width:1120px}
+.posts-page .right{display:flex; align-items:center; gap:22px}
+.posts-page .right nav{display:flex; gap:22px}
+.posts-page .right nav a{color:var(--muted); text-decoration:none; font-size:15px}
+.posts-page .right nav a:hover,.posts-page .right nav a[aria-current]{color:var(--ink)}
+@media (max-width:700px){ .posts-page .right nav{display:none} }
 
-.post-grid{display:grid; gap:20px; list-style:none; margin:0; padding:0}
-.post-card{
-  display:block; border:1px solid var(--line); border-radius:16px; padding:24px;
-  text-decoration:none; color:inherit; background:var(--surface);
-  transition:border-color .2s;
+main.posts{padding:0 0 96px; max-width:none}
+.posts-hero{position:relative; overflow:hidden; text-align:center; padding:80px 24px 56px}
+.posts-hero::before{
+  content:""; position:absolute; inset:-30% -10% 0; z-index:-1;
+  background:
+    radial-gradient(38% 50% at 30% 40%, var(--glow-1), transparent 70%),
+    radial-gradient(32% 45% at 72% 55%, var(--glow-2), transparent 70%);
 }
-.post-card:hover{border-color:var(--accent)}
-.post-card .meta{color:var(--muted); font-size:14px; margin:0 0 8px}
-.post-card h2{margin:0 0 8px; font-size:20px; letter-spacing:-.01em; color:var(--ink)}
-.post-card p{margin:0; color:var(--muted); font-size:16px}
+.posts-hero .label{color:var(--accent); font-size:14px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; margin:0 auto 12px}
+.posts-hero h1{font-size:clamp(40px,6vw,64px); line-height:1.04; letter-spacing:-.04em; margin:0 auto 16px; max-width:12em}
+.posts-hero p{color:var(--muted); font-size:clamp(17px,2vw,20px); max-width:34em; margin:0 auto}
 
-.posts-empty{
-  border:1px dashed var(--line); border-radius:16px; padding:32px 24px;
-  color:var(--muted); font-size:16px;
+.post-list{max-width:1120px; margin:0 auto; padding:0 24px; list-style:none; display:grid; gap:28px; grid-template-columns:repeat(3,1fr)}
+.post-list li{margin:0}
+.post-card{
+  height:100%; display:flex; flex-direction:column; overflow:hidden;
+  background:var(--surface); border:1px solid var(--line); border-radius:24px;
+  color:inherit; text-decoration:none;
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s;
+}
+.post-card:hover{transform:translateY(-4px); border-color:color-mix(in srgb, var(--accent) 45%, var(--line)); box-shadow:0 30px 60px -36px var(--glow-1)}
+.post-card .cover{position:relative; aspect-ratio:16/10; overflow:hidden; background:linear-gradient(135deg,#4f5bd5 0%,#6d5bd0 55%,#2aa6a0 100%)}
+.post-card .body{display:flex; flex-direction:column; gap:10px; padding:24px 26px 26px; flex:1}
+.post-card .meta{display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; color:var(--muted); font-size:14px; margin:0}
+.post-card .tag{color:var(--accent); background:color-mix(in srgb, var(--accent) 13%, transparent); border-radius:999px; padding:3px 10px; font-weight:600; font-size:13px}
+.post-card h2{margin:0; font-size:22px; line-height:1.25; letter-spacing:-.02em; color:var(--ink)}
+.post-card p{margin:0; color:var(--muted); font-size:16px; line-height:1.55}
+.post-card .more{margin-top:auto; padding-top:6px; color:var(--accent); font-weight:600; font-size:15px}
+.post-card:hover .more{text-decoration:underline; text-underline-offset:3px}
+
+/* Newest post: wide, cover beside the text. */
+.post-list li.featured{grid-column:1/-1}
+.post-list li.featured .post-card{display:grid; grid-template-columns:1.15fr 1fr}
+.post-list li.featured .cover{aspect-ratio:auto; min-height:400px}
+.post-list li.featured .body{justify-content:center; padding:44px 48px; gap:14px}
+.post-list li.featured h2{font-size:clamp(26px,3vw,34px); line-height:1.15; letter-spacing:-.03em}
+.post-list li.featured p{font-size:17px}
+.takeaways{list-style:none; padding:0; margin:4px 0 6px; display:grid; gap:8px}
+.takeaways li{position:relative; padding-left:24px; color:var(--ink); font-size:15px; line-height:1.5; margin:0}
+.takeaways li::before{content:""; position:absolute; left:2px; top:.55em; width:8px; height:8px; border-radius:50%; background:var(--accent)}
+
+/* Cover art: screenshots fanned out on the gradient. */
+.fan{position:absolute; inset:0}
+.fan img{
+  position:absolute; top:24%; width:30%; height:auto; border-radius:14px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.25), 0 24px 40px -14px rgba(10,12,40,.6);
+}
+.fan img:nth-child(2){left:5%; top:30%; transform:rotate(-8deg)}
+.fan img:nth-child(3){left:35%; top:18%; z-index:2; width:31%}
+.fan img:nth-child(4){right:5%; top:30%; transform:rotate(8deg)}
+.fan .badge{
+  position:absolute; top:22px; left:22px; z-index:3; color:#fff; font-weight:700; font-size:14px;
+  background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.3); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  padding:6px 12px; border-radius:999px;
+}
+
+.posts-soon{max-width:1120px; margin:40px auto 0; padding:0 24px; text-align:center; color:var(--muted); font-size:15px}
+
+@media (max-width:900px){
+  .post-list{grid-template-columns:repeat(2,1fr)}
+  .post-list li.featured .post-card{grid-template-columns:1fr}
+  .post-list li.featured .cover{min-height:0; aspect-ratio:16/10}
+  .post-list li.featured .body{padding:28px}
+}
+@media (max-width:600px){
+  .posts-hero{padding:56px 24px 40px}
+  .post-list{grid-template-columns:1fr; gap:20px}
 }
 
 /* Article pages: a touch wider than the 720px legal-page column reads better

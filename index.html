@@ -54,9 +54,13 @@ h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI
   border-bottom:1px solid var(--line);
 }
 .bar .wrap{display:flex; align-items:center; justify-content:space-between; height:60px}
-.brand{display:flex; align-items:center; gap:10px; font-weight:700; font-size:19px; letter-spacing:-.01em; text-decoration:none}
-.brand img{width:28px; height:28px; border-radius:7px}
-.brand span{color:var(--accent)}
+/* Brand lockup: app icon + "Ebb" + "card" on a flashcard, with a second card peeking out behind. */
+.brand{display:flex; align-items:center; gap:9px; text-decoration:none; color:var(--ink); font-weight:800; font-size:21px; letter-spacing:-.035em; line-height:1}
+.brand img{width:32px; height:32px; border-radius:8px; display:block}
+.brand .wm{display:flex; align-items:center; gap:6px; color:var(--ink)}
+.brand .wm-card{position:relative; display:flex; align-items:center; height:32px; padding:0 9px 1px; border-radius:8px; background:#4f5bd5; color:#fff}
+.brand .wm-card::before{content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit; background:inherit; opacity:.25; transform:translate(3px,-4px) rotate(-7deg)}
+:root[data-theme="dark"] .brand .wm-card{background:#fff; color:#3540c2}
 .right{display:flex; align-items:center; gap:22px}
 .right nav{display:flex; gap:22px}
 .right nav a{text-decoration:none; color:var(--muted); font-size:15px}
@@ -267,7 +271,7 @@ footer a:hover{color:var(--ink)}
 
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/apple-touch-icon.png" alt="" width="28" height="28"><b>Ebb<span>card</span></b></a>
+    <a class="brand" href="#top" aria-label="Ebbcard home"><img src="/img/apple-touch-icon.png" alt="" width="32" height="32"><span class="wm">Ebb<span class="wm-card">card</span></span></a>
     <div class="right">
       <nav aria-label="Sections">
         <a href="#decks">Features</a>
