@@ -34,3 +34,122 @@ main.article .wrap{max-width:760px}
 .article th{color:var(--muted); font-weight:600}
 .back-to-posts{display:inline-block; margin-top:8px; color:var(--muted); font-size:14px; text-decoration:none}
 .back-to-posts:hover{color:var(--ink)}
+
+/* Flashcard comparison */
+main.comparison{
+  max-width:920px;
+  padding-top:clamp(24px,5vw,64px);
+}
+.comparison-header{max-width:720px; margin-bottom:46px}
+.comparison-header .back-to-posts{margin:0 0 18px}
+.comparison h1{
+  max-width:690px;
+  margin-bottom:12px;
+  font-size:clamp(34px,6vw,60px);
+  line-height:1.06;
+  letter-spacing:-.045em;
+  text-wrap:balance;
+}
+.comparison .article-meta{margin-bottom:24px}
+.comparison-lead{font-size:clamp(19px,2.5vw,23px); line-height:1.5}
+.comparison-note{font-size:15px; color:var(--muted)}
+.comparison-nav{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+.comparison-nav a{
+  padding:6px 12px;
+  border:1px solid var(--line);
+  border-radius:99px;
+  background:var(--surface);
+  font-size:14px;
+  text-decoration:none;
+}
+.comparison-nav a:hover,.comparison-nav a:focus-visible{border-color:var(--accent)}
+.comparison-section{margin-bottom:44px}
+.comparison-section h2,.app-profile{scroll-margin-top:85px}
+.comparison-section h2{
+  margin:0 0 10px;
+  font-size:clamp(25px,4vw,35px);
+  line-height:1.2;
+  letter-spacing:-.03em;
+  text-wrap:balance;
+}
+.comparison-section > p{max-width:68ch}
+.comparison a:not(.brand){text-underline-offset:3px}
+.app-profile{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(160px,205px);
+  align-items:center;
+  gap:clamp(24px,5vw,56px);
+  padding:26px 0;
+  border-top:1px solid var(--line);
+}
+.app-profile:first-of-type{margin-top:26px}
+.app-profile h3{margin:0 0 8px; font-size:clamp(23px,3vw,29px); letter-spacing:-.025em; line-height:1.2}
+.app-profile p:last-child{margin-bottom:0}
+.reader-note{
+  padding:9px 12px;
+  border-inline-start:2px solid var(--accent);
+  background:var(--surface);
+  font-size:15px;
+}
+.app-shot{margin:0}
+.app-shot-image{
+  display:block;
+  width:fit-content;
+  max-width:100%;
+  margin-inline:auto;
+  border-radius:10px;
+  box-shadow:0 0 0 1px var(--line);
+}
+.app-shot img{
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:330px;
+  border-radius:inherit;
+}
+.app-shot figcaption{
+  margin-top:9px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.4;
+  text-align:center;
+}
+.app-shot figcaption span{display:block; margin-top:3px}
+.comparison th[scope="row"]{font-weight:650}
+.comparison thead{background:var(--surface)}
+
+@media(max-width:600px){
+  main.comparison{padding-inline:18px}
+  .comparison-header{margin-bottom:34px}
+  .app-profile{grid-template-columns:1fr; gap:18px; padding:22px 0}
+  .app-shot{max-width:218px; margin-inline:auto}
+  .comparison table{font-size:13px; overflow-wrap:anywhere}
+  .comparison th,.comparison td{padding:7px 6px}
+}
+
+.comparison-preview{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:end;
+  gap:14px;
+  margin:22px 0;
+}
+.comparison-preview a{
+  display:grid;
+  justify-items:center;
+  gap:6px;
+  min-width:78px;
+  color:var(--muted);
+  font-size:13px;
+  text-decoration:none;
+}
+.comparison-preview a:hover{color:var(--accent)}
+.comparison-preview img{
+  display:block;
+  width:auto;
+  height:clamp(124px,28vw,160px);
+  border-radius:8px;
+  box-shadow:0 0 0 1px var(--line);
+}
+.comparison-nav + .comparison-note{margin:17px 0 0}
