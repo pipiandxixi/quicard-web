@@ -1,0 +1,7 @@
+﻿Front,Back,Tags
+"der Hund","the dog",german animals
+"la manzana","the apple",spanish food
+"学校","school (がっこう)",japanese
+"What is the powerhouse of the cell?","The mitochondrion",biology
+"The {{c1::mitochondrion}} makes most of the cell's ATP.",,biology cloze
+"Capital of France, in one word","Paris",geography

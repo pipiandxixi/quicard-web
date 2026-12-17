@@ -12,7 +12,118 @@
 <meta property="og:description" content="Open shared decks exactly as they were made, make cards from your notes, and sync through your own iCloud. $4.99 once on iPhone, free on Mac. Coming soon.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ebbcard.com/">
-<meta property="og:image" content="https://ebbcard.com/img/mac-library.webp">
+<link rel="canonical" href="https://ebbcard.com/">
+<meta property="og:site_name" content="Ebbcard">
+<meta property="og:image" content="https://ebbcard.com/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ebbcard — Flashcards for iPhone & Mac">
+<meta name="twitter:description" content="Flashcards for iPhone and Mac. Open shared .apkg decks exactly as they were made, turn a page of notes into cards, and sync through your own iCloud. $4.99 once on iPhone, free on Mac, no subscription.">
+<meta name="twitter:image" content="https://ebbcard.com/img/og-home.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ebbcard.com/#org",
+   "name": "Ebbcard",
+   "url": "https://ebbcard.com/",
+   "logo": "https://ebbcard.com/img/apple-touch-icon.png",
+   "email": "support@ebbcard.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ebbcard.com/#website",
+   "name": "Ebbcard",
+   "url": "https://ebbcard.com/",
+   "publisher": {
+    "@id": "https://ebbcard.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Ebbcard",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "iOS 17 or later, macOS 14 or later",
+   "description": "Flashcards for iPhone and Mac: open shared .apkg decks with their templates, pictures, audio and review history; make cards from notes; review with FSRS or SM-2; sync through your own iCloud.",
+   "url": "https://ebbcard.com/",
+   "image": "https://ebbcard.com/img/og-home.jpg",
+   "publisher": {
+    "@id": "https://ebbcard.com/#org"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "iPhone app, one-time purchase",
+     "price": "4.99",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Mac app",
+     "price": "0",
+     "priceCurrency": "USD"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I bring the decks I already have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Ebbcard opens .apkg deck files, including custom card templates, pictures, audio and the review progress that came with them. You can also import CSV and text files from spreadsheets and other flashcard apps, using our CSV template if you’re starting from scratch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I get my cards back out?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Export any deck as an .apkg file, with its templates and media. Your own review progress stays with you and syncs through iCloud."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is my data kept?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On your devices and in your own iCloud account. There's no Ebbcard account, no analytics, and no server of ours that sees your cards. See our Privacy Policy."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it use AI to write my cards?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Text in a picture is recognized on your device with Apple's own frameworks, and you decide what goes on each card. On iPhone with iOS 18 or later, you can also translate a card on your device while you study."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a version for Android, Windows or the web?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not right now. Ebbcard is made for iPhone (iOS 17 or later) and Mac (macOS 14 or later)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When can I get it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ebbcard is coming to the App Store soon. Questions in the meantime? Write to support@ebbcard.com."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <script>
 /* Set the theme before first paint: saved choice, otherwise the system setting. */
 (function () {
@@ -471,7 +582,7 @@ footer a:hover{color:var(--ink)}
       <div class="faq">
         <details open>
           <summary>Can I bring the decks I already have?</summary>
-          <p>Yes. Ebbcard opens .apkg deck files, including custom card templates, pictures, audio and the review progress that came with them. You can also import CSV and text files from spreadsheets and other flashcard apps.</p>
+          <p>Yes. Ebbcard opens .apkg deck files, including custom card templates, pictures, audio and the review progress that came with them. You can also import CSV and text files from spreadsheets and other flashcard apps, using our <a href="/templates/ebbcard-cards-template.csv" download>CSV template</a> if you’re starting from scratch.</p>
         </details>
         <details>
           <summary>Can I get my cards back out?</summary>

@@ -6,11 +6,21 @@
 <title>Support — Ebbcard</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<meta name="description" content="Get help with Ebbcard, or get in touch.">
+<meta name="description" content="Help with Ebbcard: importing .apkg decks and CSV tables (with a free template), iCloud backup and sync, pricing, privacy, and how to reach us at support@ebbcard.com.">
 <meta name="color-scheme" content="dark light">
 <meta property="og:title" content="Support — Ebbcard">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ebbcard.com/support/">
+<link rel="canonical" href="https://ebbcard.com/support/">
+<meta property="og:description" content="Help with Ebbcard: importing .apkg decks and CSV tables (with a free template), iCloud backup and sync, pricing, privacy, and how to reach us at support@ebbcard.com.">
+<meta property="og:site_name" content="Ebbcard">
+<meta property="og:image" content="https://ebbcard.com/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Support — Ebbcard">
+<meta name="twitter:description" content="Help with Ebbcard: importing .apkg decks and CSV tables (with a free template), iCloud backup and sync, pricing, privacy, and how to reach us at support@ebbcard.com.">
+<meta name="twitter:image" content="https://ebbcard.com/img/og-home.jpg">
 <script>
 (function () {
   var saved = null;
@@ -43,7 +53,11 @@
   <p>Yes, if you're signed in to iCloud on the device. Ebbcard syncs your decks, cards, review history, pictures and sounds to your own iCloud account automatically, a few seconds after each change. The sync button at the top of the Decks screen shows its status. To stop syncing, turn Ebbcard off under Settings → [your name] → iCloud on iPhone, or System Settings → [your name] → iCloud on Mac.</p>
 
   <h2>Can I import my existing decks?</h2>
-  <p>Yes — <code>.apkg</code> files, including decks with custom card templates.</p>
+  <p>Yes — <code>.apkg</code> files, including decks with custom card templates, pictures, audio and review history. You can also import CSV, TSV and plain-text tables, for example from a spreadsheet or another flashcard app’s export.</p>
+
+  <h2 id="csv">How should a CSV file look?</h2>
+  <p>One card per row: the front, then the back, then tags (optional, separated by spaces). A first row such as <code>Front,Back,Tags</code> is recognised as column names and isn’t imported. Commas, semicolons, tabs and <code>|</code> all work as separators. Put a field in double quotes if it contains a comma or a line break. To make a cloze card, write <code>{{c1::…}}</code> around the hidden part of the front and leave the back empty.</p>
+  <p><a href="/templates/ebbcard-cards-template.csv" download>Download the CSV template</a> (open it in Excel, Numbers or Google Sheets, replace the examples, and save as CSV, UTF-8). Then choose <b>Add → Import Decks…</b> in Ebbcard and pick the file. You’ll see a preview before anything is imported.</p>
 
   <h2>Does Ebbcard cost anything?</h2>
   <p>The iPhone app is a one-time purchase of $4.99, with no subscriptions, no ads and no in-app purchases. The Mac app is free, and syncs with your iPhone through iCloud.</p>

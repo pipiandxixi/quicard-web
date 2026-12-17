@@ -275,3 +275,8 @@ main.comparison{
 .about-comparison{margin:36px 0 8px; padding:16px 18px; border:1px solid var(--line); border-radius:14px; background:var(--surface)}
 .about-comparison p{font-size:13.5px; line-height:1.6; color:var(--muted); margin:0}
 .about-comparison b{color:var(--ink)}
+.key-takeaways{margin:22px 0 26px; padding:18px 22px; border-radius:16px; background:var(--surface); border:1px solid var(--line)}
+.key-takeaways h2{font-size:17px; margin:0 0 10px}
+.key-takeaways ul{margin:0; padding-left:18px}
+.key-takeaways li{font-size:15px; line-height:1.55; margin:0 0 8px}
+.key-takeaways li:last-child{margin-bottom:0; color:var(--muted)}

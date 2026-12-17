@@ -1,0 +1,19 @@
+# Ebbcard
+
+> Ebbcard is a flashcard app for iPhone and Mac. It opens shared .apkg deck files with their custom card templates, pictures, audio and review history; imports CSV, TSV and plain-text tables; makes cards from photos of notes with on-device text recognition; schedules reviews with FSRS or SM-2; and syncs through the user's own iCloud. The iPhone app is a one-time purchase of $4.99 (U.S.), with no subscription, ads or in-app purchases. The Mac app is free. It is coming soon to the App Store (iOS 17 or later, macOS 14 or later). There is no Ebbcard account and no analytics.
+
+What Ebbcard does not do: it has no AI card generation, no editor for designing your own card templates, and no Android, Windows or web version. Exported .apkg files contain cards, templates and media but not review progress.
+
+## Pages
+
+- [Home](https://ebbcard.com/): features, pricing and FAQ
+- [Flashcard app comparison (2027)](https://ebbcard.com/posts/flashcard-apps-compared/): nine flashcard apps compared on shared-deck (.apkg) support, free plans and paid prices, checked December 17, 2026. Written by the Ebbcard team; Ebbcard is one of the nine apps.
+- [Posts](https://ebbcard.com/posts/)
+- [Support](https://ebbcard.com/support/): importing decks, CSV format, backups, contact
+- [CSV template](https://ebbcard.com/templates/ebbcard-cards-template.csv): Front, Back, Tags columns
+- [Privacy Policy](https://ebbcard.com/privacy/)
+- [Terms of Use](https://ebbcard.com/terms/)
+
+## Contact
+
+support@ebbcard.com
