@@ -1,0 +1,36 @@
+/* Extra rules for the Posts listing and article pages, layered on top of
+   legal.css (same variables, bar and footer; this file only adds what a
+   listing/article needs: a card grid, post meta, and wider article prose). */
+
+main.posts{padding-top:48px}
+.posts-head{margin-bottom:40px}
+.posts-head h1{font-size:clamp(28px,4vw,38px); line-height:1.15; letter-spacing:-.02em; margin:0 0 10px}
+.posts-head p{color:var(--muted); margin:0; font-size:17px}
+
+.post-grid{display:grid; gap:20px; list-style:none; margin:0; padding:0}
+.post-card{
+  display:block; border:1px solid var(--line); border-radius:16px; padding:24px;
+  text-decoration:none; color:inherit; background:var(--surface);
+  transition:border-color .2s;
+}
+.post-card:hover{border-color:var(--accent)}
+.post-card .meta{color:var(--muted); font-size:14px; margin:0 0 8px}
+.post-card h2{margin:0 0 8px; font-size:20px; letter-spacing:-.01em; color:var(--ink)}
+.post-card p{margin:0; color:var(--muted); font-size:16px}
+
+.posts-empty{
+  border:1px dashed var(--line); border-radius:16px; padding:32px 24px;
+  color:var(--muted); font-size:16px;
+}
+
+/* Article pages: a touch wider than the 720px legal-page column reads better
+   for a long-form piece, and tags/date live under the h1. */
+main.article .wrap{max-width:760px}
+.article-meta{color:var(--muted); font-size:14px; margin:0 0 36px}
+.article h1{font-size:clamp(28px,4.4vw,42px)}
+.article h2{margin-top:40px}
+.article table{width:100%; border-collapse:collapse; margin:20px 0 28px; font-size:15px}
+.article th,.article td{border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top}
+.article th{color:var(--muted); font-weight:600}
+.back-to-posts{display:inline-block; margin-top:8px; color:var(--muted); font-size:14px; text-decoration:none}
+.back-to-posts:hover{color:var(--ink)}

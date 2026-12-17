@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ebbcard — Flashcards, reviewed before you forget</title>
+<title>Flashcard App for iPhone & Mac | Ebbcard</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<meta name="description" content="Ebbcard is a flashcard app for iPhone with full support for .apkg decks and their custom templates. Open shared decks exactly as they were made, make cards fast on your phone, and review with FSRS.">
+<meta name="description" content="Make flashcards from text, notes, and photos. See what to review today with spaced repetition, and sync your decks and progress across iPhone and Mac.">
 <meta name="color-scheme" content="dark light">
-<meta property="og:title" content="Ebbcard">
-<meta property="og:description" content="Flashcards for iPhone with full .apkg support. Coming soon.">
+<meta property="og:title" content="Flashcard App for iPhone & Mac | Ebbcard">
+<meta property="og:description" content="Make flashcards from text, notes, and photos. See what to review today with spaced repetition, and sync across iPhone and Mac. Coming soon.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ebbcard.com/">
 <script>
@@ -99,16 +99,44 @@ section{padding:56px 0}
 .label{color:var(--accent); font-size:14px; font-weight:600; margin:0 0 10px}
 h2{font-size:clamp(28px,4vw,38px); line-height:1.15; letter-spacing:-.02em; margin:0 0 16px; max-width:18em}
 .sub{color:var(--muted); max-width:36em; margin:0 0 36px}
-.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px}
-.card{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:24px}
+
+/* Bento feature grid: an uneven mix of card sizes; two carry a real screenshot,
+   shown at its own aspect ratio (no cropping) beside the text, not behind it. */
+.grid{display:grid; grid-template-columns:repeat(2,1fr); grid-auto-rows:auto; gap:16px}
+.card{
+  background:var(--surface); border:1px solid var(--line); border-radius:18px;
+  padding:24px; overflow:hidden;
+}
 .card h3{font-size:18px; margin:0 0 8px; letter-spacing:-.01em}
 .card p{margin:0; color:var(--muted); font-size:16px}
+.card.media{grid-column:span 2; display:flex; align-items:center; gap:28px; padding:20px}
+.card.media .shot{flex:0 0 auto; width:150px; border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+.card.media .shot img{display:block; width:100%; height:auto}
+.card.media .shot img.dark-only,.card.media .shot img.light-only{display:none}
+:root[data-theme="dark"] .card.media .shot img.dark-only{display:block}
+:root[data-theme="light"] .card.media .shot img.light-only{display:block}
+.card.media .text{flex:1 1 auto; min-width:0}
+.card.media .text h3{margin-top:0}
+@media (max-width:640px){
+  .card.media{flex-direction:column; text-align:center; align-items:center}
+  .card.media .shot{width:120px}
+}
+@media (max-width:520px){ .grid{grid-template-columns:1fr} .card.media{grid-column:span 1} }
 
-/* Screens strip */
-.screens{display:grid; grid-template-columns:repeat(3,1fr); gap:28px; align-items:start}
+/* Screens strip: iPhone and Mac side by side, same real decks on both */
+.screens{display:grid; grid-template-columns:repeat(2,1fr); gap:28px 36px; align-items:start}
 .screens figure{margin:0}
 .screens figcaption{text-align:center; color:var(--muted); font-size:15px; margin-top:16px}
-@media (max-width:700px){ .screens{grid-template-columns:1fr; max-width:280px; margin:0 auto} }
+@media (max-width:700px){ .screens{grid-template-columns:1fr; max-width:320px; margin:0 auto} }
+
+/* A Mac window: a plain rounded frame with a thin title bar, no device bezel needed */
+.mac{
+  width:100%; border:1px solid var(--line); border-radius:12px; overflow:hidden;
+  background:var(--surface); box-shadow:var(--shadow); aspect-ratio:1440/900;
+}
+.mac .bar-top{height:28px; background:var(--bezel); display:flex; align-items:center; gap:7px; padding:0 12px}
+.mac .bar-top i{width:11px; height:11px; border-radius:50%; background:var(--line); display:block}
+.mac img{display:block; width:100%; height:calc(100% - 28px); object-fit:cover; object-position:top}
 
 /* Forgetting curve */
 .curve{background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:28px 28px 20px}
@@ -139,6 +167,7 @@ footer a:hover{color:var(--ink)}
         <a href="#features">Features</a>
         <a href="#screens">Screens</a>
         <a href="#why-ebb">Why Ebb</a>
+        <a href="/posts/">Posts</a>
       </nav>
       <button class="theme" id="themeBtn" type="button" aria-label="Switch between dark and light theme">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -153,20 +182,20 @@ footer a:hover{color:var(--ink)}
   <div class="hero">
     <div>
       <p class="eyebrow">Flashcards for iPhone · Full .apkg support</p>
-      <h1>Flip the card before the tide goes out.</h1>
-      <p class="lead">Ebbcard opens shared .apkg decks, custom templates included, exactly as their authors made them, and lets you make new cards without wrestling with a tiny keyboard.</p>
+      <h1>Make flashcards from what you're learning.</h1>
+      <p class="lead">Turn a phrase, a page of notes, or a diagram into a card. Ebbcard shows you what to review today, on iPhone or Mac.</p>
       <span class="badge">Coming soon</span>
       <p class="fine">iOS 17 and later · Your decks stay on your device</p>
     </div>
     <div class="stage">
       <button class="phone flip" id="flip" type="button" aria-label="Flip the card: show the answer">
         <span class="face front">
-          <img class="dark-only"  src="img/app-question-dark.png"  alt="Ebbcard study screen showing a Japanese flashcard question, in the dark theme" width="780" height="1695">
-          <img class="light-only" src="img/app-question-light.png" alt="Ebbcard study screen showing a Japanese flashcard question, in the light theme" width="780" height="1695">
+          <img class="dark-only"  src="img/hero-diagram-question-dark.png"  alt="Ebbcard study screen showing a flashcard made from a solar-system diagram, asking to name the labeled planet, in the dark theme" width="780" height="1694">
+          <img class="light-only" src="img/hero-diagram-question-light.png" alt="Ebbcard study screen showing a flashcard made from a solar-system diagram, asking to name the labeled planet, in the light theme" width="780" height="1694">
         </span>
         <span class="face back">
-          <img class="dark-only"  src="img/app-answer-dark.png"  alt="The same card flipped to its answer, with Again, Hard, Good and Easy buttons, in the dark theme" width="780" height="1695">
-          <img class="light-only" src="img/app-answer-light.png" alt="The same card flipped to its answer, with Again, Hard, Good and Easy buttons, in the light theme" width="780" height="1695">
+          <img class="dark-only"  src="img/hero-diagram-answer-dark.png"  alt="The same card flipped to its answer: the diagram with Mercury's label revealed, a note that there are eight planets in order from the Sun, and Again, Hard, Good and Easy buttons, in the dark theme" width="780" height="1694">
+          <img class="light-only" src="img/hero-diagram-answer-light.png" alt="The same card flipped to its answer: the diagram with Mercury's label revealed, a note that there are eight planets in order from the Sun, and Again, Hard, Good and Easy buttons, in the light theme" width="780" height="1694">
         </span>
       </button>
       <p class="hint" id="hint">Tap the phone to flip the card</p>
@@ -178,13 +207,22 @@ footer a:hover{color:var(--ink)}
     <h2>Made for the way you already study.</h2>
     <p class="sub">Bring your decks along, and keep the parts of spaced repetition that work.</p>
     <div class="grid">
-      <div class="card">
-        <h3>.apkg decks, as made</h3>
-        <p>Full support for the .apkg standard and custom templates. Import decks from the community: card templates, images, audio, formulas and cloze deletions show the way the deck author designed them.</p>
+      <div class="card media">
+        <div class="shot"><img loading="lazy" src="img/feature-spanish.png" alt="A shared Spanish deck's cloze card, answer side: a fill-in-the-blank sentence, a picture, the English translation and an audio button" width="780" height="1694"></div>
+        <div class="text">
+          <h3>.apkg decks, as made</h3>
+          <p>Full support for the .apkg standard and custom templates. Import decks from the community: card templates, images, audio, formulas and cloze deletions show the way the deck author designed them.</p>
+        </div>
       </div>
-      <div class="card">
-        <h3>Make cards fast</h3>
-        <p>Write the front, then the back, one step at a time. Add pictures and sounds, or take a picture of a page, crop it and erase the parts you want to be quizzed on.</p>
+      <div class="card media">
+        <div class="shot">
+          <img class="light-only" loading="lazy" src="img/feature-ocr.png" alt="Ebbcard's photo editor over a handwritten photosynthesis page, with Crop, Erase and OCR tools and recognized text ready to copy, in the light theme" width="780" height="1694">
+          <img class="dark-only" loading="lazy" src="img/feature-ocr-dark.png" alt="Ebbcard's photo editor over a handwritten photosynthesis page, with Crop, Erase and OCR tools and recognized text ready to copy, in the dark theme" width="780" height="1694">
+        </div>
+        <div class="text">
+          <h3>Make cards fast</h3>
+          <p>Write the front, then the back, one step at a time. Add pictures and sounds, or take a picture of a page, crop it and erase the parts you want to be quizzed on.</p>
+        </div>
       </div>
       <div class="card">
         <h3>Smart spacing</h3>
@@ -200,28 +238,35 @@ footer a:hover{color:var(--ink)}
   <section id="screens">
     <p class="label">Inside the app</p>
     <h2>Calm screens that keep the card in front.</h2>
-    <p class="sub">Dark, light and eye-care themes, so late-night review is easy on the eyes. This page follows your choice too.</p>
+    <p class="sub">On iPhone or Mac, the same decks and the same progress. Dark, light and eye-care themes, so late-night review is easy on the eyes. This page follows your choice too.</p>
     <div class="screens">
       <figure>
-        <div class="phone">
+        <div class="phone" style="aspect-ratio:1320/2868">
           <img class="dark-only"  loading="lazy" src="img/app-decks-dark.png"  alt="Deck list in the dark theme" width="780" height="1695">
           <img class="light-only" loading="lazy" src="img/app-decks-light.png" alt="Deck list in the light theme" width="780" height="1695">
         </div>
         <figcaption>Your decks, with today's count</figcaption>
       </figure>
       <figure>
-        <div class="phone">
+        <div class="mac">
+          <div class="bar-top"><i></i><i></i><i></i></div>
+          <img loading="lazy" src="img/feature-mac-library.png" alt="The Mac app's deck library, with a study-performance summary: cards due, streak and retention" width="900" height="562">
+        </div>
+        <figcaption>Every deck and your progress, on Mac</figcaption>
+      </figure>
+      <figure>
+        <div class="phone" style="aspect-ratio:1320/2868">
           <img class="dark-only"  loading="lazy" src="img/app-deck-dark.png"  alt="A deck's page with its study plan, in the dark theme" width="780" height="1695">
           <img class="light-only" loading="lazy" src="img/app-deck-light.png" alt="A deck's page with its study plan, in the light theme" width="780" height="1695">
         </div>
         <figcaption>A study plan for every deck</figcaption>
       </figure>
       <figure>
-        <div class="phone">
-          <img class="dark-only"  loading="lazy" src="img/app-answer-dark.png"  alt="A flipped card with the four rating buttons, in the dark theme" width="780" height="1695">
-          <img class="light-only" loading="lazy" src="img/app-answer-light.png" alt="A flipped card with the four rating buttons, in the light theme" width="780" height="1695">
+        <div class="mac">
+          <div class="bar-top"><i></i><i></i><i></i></div>
+          <img loading="lazy" src="img/feature-mac-study.png" alt="The same Taylor-series calculus card, studied on the Mac app, with its formula and graph rendered the same way" width="900" height="562">
         </div>
-        <figcaption>Rate the answer, move on</figcaption>
+        <figcaption>Pick up right where you left off</figcaption>
       </figure>
     </div>
   </section>
@@ -241,7 +286,7 @@ footer a:hover{color:var(--ink)}
 
 <footer>
   <div class="wrap">
-    <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a><br>
+    <a href="/posts/">Posts</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a><br>
     © 2026 Ebbcard.
   </div>
 </footer>

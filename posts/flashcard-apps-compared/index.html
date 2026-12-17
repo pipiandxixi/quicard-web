@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcard apps compared: compatibility, pricing, AI and platforms — Ebbcard</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="description" content="A neutral, sourced comparison of nine flashcard apps — AnkiMobile, Brainscape, Ebbcard, Gizmo, Knowt, Mochi, Noji, Quizlet and RemNote — across positioning, Anki compatibility, scheduling, AI, pricing, platforms and age.">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Flashcard apps compared: compatibility, pricing, AI and platforms">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ebbcard.com/posts/flashcard-apps-compared/">
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("ebb-theme"); } catch (e) {}
+  var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+})();
+</script>
+<link rel="stylesheet" href="/css/legal.css">
+<link rel="stylesheet" href="/css/posts.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/">Ebb<span>card</span></a>
+    <button class="theme" id="themeBtn" type="button" aria-label="Switch between dark and light theme">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap article">
+  <a class="back-to-posts" href="/posts/">← All posts</a>
+  <h1>Flashcard apps compared: compatibility, pricing, AI and platforms</h1>
+  <p class="article-meta">Published 2026-12-17 · Ebbcard team</p>
+
+  <p>We make a flashcard app, so we're not a neutral party. This piece is our attempt to write about the other apps in this space the way we'd want someone to write about ours: sourced, dated, and without words like "better" or "best" standing in for an actual comparison. Where a claim comes from a vendor's own marketing rather than something we could check independently, we say so.</p>
+
+  <h2>How we checked this</h2>
+  <p>We looked at nine apps that offer flashcards with some form of spaced repetition: AnkiMobile, Brainscape, Ebbcard, Gizmo, Knowt, Mochi, Noji (formerly Anki Pro) and Quizlet, plus RemNote. Each was checked independently against official pricing pages, help-center docs and App Store listings, dated 2026-12-17. A few official pages blocked automated fetching and returned errors instead of content; for those we used App Store aggregator sites or search-result summaries, and we say so inline. Prices, usage limits and ratings change often — check the vendor's own page before deciding anything based on a number here. We did not test every app hands-on; most of this is drawn from public documentation, not our own usage.</p>
+  <p>Products are listed alphabetically in every table below, not ranked by how favorably they come out.</p>
+
+  <h2>Is flashcard study the core product, or a feature?</h2>
+  <p>Some of these apps are built around flashcards and spaced repetition specifically. Others offer flashcards as one mode inside a broader notes or AI-study-tool product, alongside quizzes, summarizers or AI tutoring.</p>
+  <table>
+    <tr><th>App</th><th>Positioning</th></tr>
+    <tr><td>AnkiMobile</td><td>Describes itself as "a mobile companion to Anki" — the official desktop app's iOS client. Flashcards/spaced repetition is its only function. [vendor's own description]</td></tr>
+    <tr><td>Brainscape</td><td>Flashcards and spaced repetition are the core product; it also runs a marketplace of user-published card sets, including certified content.</td></tr>
+    <tr><td>Ebbcard</td><td>Flashcards and spaced repetition are the only function — no notes, summaries or AI tutor.</td></tr>
+    <tr><td>Gizmo</td><td>Its help center groups "Memorise" (flashcards) alongside AI Tutor, "Gizmo Live" and practice tests as parallel modes; flashcards are one tool among several.</td></tr>
+    <tr><td>Knowt</td><td>Markets itself as "every AI study tool you need," with flashcards as one feature alongside note summarizing, lecture transcription and exam prep content.</td></tr>
+    <tr><td>Mochi</td><td>Built around Markdown notes with spaced-repetition flashcards, plus language-learning helpers (dictionary lookup, translation); sits between a pure flashcard app and a notes tool.</td></tr>
+    <tr><td>Noji</td><td>Flashcards and spaced repetition are the core product, per its own homepage copy.</td></tr>
+    <tr><td>Quizlet</td><td>Its own App Store listing name changed from "More than Flashcards" to "AI-powered flashcards"; flashcards are one entry point alongside Magic Notes/Study Guides and an AI chat tutor (Q-Chat).</td></tr>
+    <tr><td>RemNote</td><td>Describes itself as a knowledge-management platform; flashcards are a feature under its "Learning" category, generated from nested notes rather than being the core unit.</td></tr>
+  </table>
+
+  <h2>How deep does Anki (.apkg) compatibility go?</h2>
+  <p>Anki's .apkg format carries card templates, media, deck hierarchy and (optionally) scheduling history. Importing it is fairly common; exporting back out, so a deck can round-trip without losing structure, is less so.</p>
+  <table>
+    <tr><th>App</th><th>Import from Anki</th><th>Export to Anki</th></tr>
+    <tr><td>AnkiMobile</td><td>Native, same mechanism as desktop Anki.</td><td>Native. Some users have reported media (images) going missing on import via AirDrop specifically; we found no official fix confirmation.</td></tr>
+    <tr><td>Brainscape</td><td>No official .apkg import found.</td><td>No official .apkg export; Pro accounts can export CSV/Excel, which drops confidence ratings and review history.</td></tr>
+    <tr><td>Ebbcard</td><td>Native: custom templates, media, deck hierarchy, and scheduling history if the file includes it.</td><td>Native: cards, custom templates and media round-trip back into Anki; by design, review progress is not included in the export (it's treated as the user's own data, kept in their iCloud sync instead), confirmed by our own round-trip unit tests.</td></tr>
+    <tr><td>Gizmo</td><td>Not documented officially; a third-party conversion-tool site claims Gizmo can read Anki content, unconfirmed by Gizmo itself.</td><td>No official .apkg export found.</td></tr>
+    <tr><td>Knowt</td><td>No official .apkg import; it supports importing Quizlet sets via a browser extension or pasted text.</td><td>No official .apkg export; supports PDF export, which drops some images. Third-party tools (e.g. QuickCards) can convert, but that's not a Knowt capability.</td></tr>
+    <tr><td>Mochi</td><td>Native, including review history; Mochi's own docs note styling may not match the original exactly, since Anki uses HTML and Mochi uses Markdown.</td><td>No .apkg export — only Mochi's own format.</td></tr>
+    <tr><td>Noji</td><td>Has an "import from Anki" entry point; fidelity for custom templates and scheduling isn't documented.</td><td>No official export; community conversion tools exist.</td></tr>
+    <tr><td>Quizlet</td><td>No official import; plain-text sets can be pasted into Anki's import dialog, but without images or audio.</td><td>No official export; only third-party browser extensions, with Anki-forum reports of these breaking over time.</td></tr>
+    <tr><td>RemNote</td><td>Official, documented support, with an option to keep review history.</td><td>RemNote's own forum and Anki's forum both have ongoing reports (as recent as December 2026) that its nested notes don't map cleanly to Anki's flat front/back fields — cloze and image-occlusion cards in particular often export incorrectly.</td></tr>
+  </table>
+
+  <h2>Which scheduling algorithm, and can you choose it?</h2>
+  <table>
+    <tr><th>App</th><th>Algorithm</th><th>User choice?</th></tr>
+    <tr><td>AnkiMobile</td><td>FSRS (v6, matching desktop Anki) or SM-2.</td><td>Yes.</td></tr>
+    <tr><td>Brainscape</td><td>Proprietary "Confidence-Based Repetition," which the vendor itself describes as distinct from FSRS or SM-2.</td><td>Not the algorithm itself; you can choose a review-pacing preset (Cramming, Default, Long-Term, Custom).</td></tr>
+    <tr><td>Ebbcard</td><td>FSRS or SM-2.</td><td>Yes, per deck.</td></tr>
+    <tr><td>Gizmo</td><td>Unnamed; its own help article says it "works automatically in the background," without identifying an algorithm.</td><td>No.</td></tr>
+    <tr><td>Knowt</td><td>Describes its spacing as based on "the forgetting curve," without publishing a formula.</td><td>You can set an exam date and adjust spacing loosely; no algorithm-level choice found.</td></tr>
+    <tr><td>Mochi</td><td>Its own simple algorithm by default; FSRS is available as an option.</td><td>Yes, switchable at any time without losing progress.</td></tr>
+    <tr><td>Noji</td><td>Describes an unnamed "advanced SR algorithm."</td><td>Not stated.</td></tr>
+    <tr><td>Quizlet</td><td>A proprietary machine-learning model the vendor calls its "learning assistant platform," not a published SM-2/FSRS implementation.</td><td>No; parameters aren't exposed.</td></tr>
+    <tr><td>RemNote</td><td>FSRS v6, Anki's SM-2, or a legacy exponential scheduler.</td><td>Yes, settable per document or folder.</td></tr>
+  </table>
+
+  <h2>What does AI-assisted card creation look like, if it exists at all?</h2>
+  <p>Where an app has it, we note what it's generated from and what limits apply. Several vendors note, in their own words, that generated output is a starting point rather than a finished card.</p>
+  <table>
+    <tr><th>App</th><th>AI card creation</th></tr>
+    <tr><td>AnkiMobile</td><td>None built in. Third-party plugins exist but run through desktop Anki's add-on system with a user-supplied API key, not inside AnkiMobile itself.</td></tr>
+    <tr><td>Brainscape</td><td>Generates cards from pasted text, PDF excerpts, Word/PowerPoint files or photos of notes; free tier can generate "a few hundred" cards, Pro is unlimited, per its pricing page.</td></tr>
+    <tr><td>Ebbcard</td><td>None. On-device OCR can pull text out of a photo, but it doesn't generate or rewrite card content — you write the front and back yourself, including anything OCR extracted.</td></tr>
+    <tr><td>Gizmo</td><td>Generates cards from YouTube videos, PDFs, notes, PowerPoint files, and photos of handwritten notes; free tier is capped (e.g. a cooldown between imports, limited daily quiz attempts).</td></tr>
+    <tr><td>Knowt</td><td>Summarizes PDFs, videos, images and PowerPoint files, and transcribes lectures, as part of its paid Ultra tier; the free tier's exact AI usage limits aren't published consistently.</td></tr>
+    <tr><td>Mochi</td><td>Limited to generating example sentences or study hints; we found no bulk card-generation feature.</td></tr>
+    <tr><td>Noji</td><td>Its site and comparison page describe no AI card-generation feature.</td></tr>
+    <tr><td>Quizlet</td><td>Magic Notes/Study Guides turns pasted or uploaded notes (up to roughly 40,000 characters) into flashcards, tests and outlines; Q-Chat is a separate AI tutor chat. Both require a Plus subscription.</td></tr>
+    <tr><td>RemNote</td><td>Generates cards from notes, PDF annotations, pasted text or lecture transcripts, billed in monthly "AI credits" (250 free, 1,000 on Pro, 20,000 on Pro+AI Tutor). RemNote's own help docs say generated cards are "best treated as a starting point."</td></tr>
+  </table>
+
+  <h2>What does it cost, and what's behind the paywall?</h2>
+  <p>"Free" and "paid" don't tell you much on their own — what matters more is whether the core spaced-repetition experience is free, or only the ability to create cards is. We found several of these numbers inconsistent across sources (vendor web pricing vs. in-app purchase pricing in particular); where that happened, we noted both instead of picking one.</p>
+  <table>
+    <tr><th>App</th><th>Model</th><th>Where the core features sit</th></tr>
+    <tr><td>AnkiMobile</td><td>One-time purchase, $24.99 (US App Store).</td><td>Everything, including FSRS/SM-2, is included at purchase — no tiers.</td></tr>
+    <tr><td>Brainscape</td><td>Free, plus Pro around $7.99/month per its own pricing page (billing period not fully spelled out there); a separate source lists App Store in-app pricing of $19.99/month, $95.99/year or a $199.99 lifetime option, which doesn't match the web price.</td><td>Free tier already includes unlimited card creation, spaced repetition and 2,500 pre-made cards; Pro mainly raises AI-generation limits and unlocks unlimited access to others' certified content.</td></tr>
+    <tr><td>Ebbcard</td><td>One-time purchase on iPhone, $4.99. Free on Mac.</td><td>Everything is included — no subscription, no in-app purchases.</td></tr>
+    <tr><td>Gizmo</td><td>Free, plus one-time "Unlimited" purchases; a 2025-01 third-party price list shows several tiers from $6.99 to $154.99, plus separate coin top-ups — we could not confirm current prices.</td><td>Creating cards and decks is free and unlimited; quiz attempts, AI tutor use and import frequency are what's capped on the free tier.</td></tr>
+    <tr><td>Knowt</td><td>Free, plus Ultra at $7.99/month billed annually ($95.99/year) or $24.99/month billed monthly.</td><td>Core flashcard/study modes are free; AI summarizing, transcription, podcasts and voice tutoring are behind Ultra.</td></tr>
+    <tr><td>Mochi</td><td>Free for unlimited local use; Pro sync subscription around $5/month on an annual plan (Mochi's own pricing page doesn't spell out the annual total).</td><td>Free tier includes unlimited cards/decks and import/export; Pro adds cross-device sync, cloud storage, publishing and AI features.</td></tr>
+    <tr><td>Noji</td><td>Free, plus a mix of subscription and one-time in-app purchases: monthly around $4.99, annual options at $44.99 or $89.99 (both appear in pricing data, inconsistently), lifetime $74.99, per a third-party price tracker.</td><td>Paid tiers unlock image/rich-text card editing, unlimited daily study, custom review presets and audio.</td></tr>
+    <tr><td>Quizlet</td><td>Free, plus Plus around $7.99/month or $35.99/year, and Plus Unlimited around $9.99/month or $44.99/year, per multiple third-party sources (Quizlet's own pricing page blocked automated access).</td><td>Free tier's Learn mode is capped at 20 rounds per set per month; core Learn/Test modes and AI features need Plus or above.</td></tr>
+    <tr><td>RemNote</td><td>Free ($0, 250 AI credits/month), Pro ($8/month, $96/year), Pro+AI Tutor ($18/month, $216/year).</td><td>Notes and flashcards are unlimited on every tier; paid tiers mainly raise the AI-credit ceiling and image-occlusion/PDF-annotation limits.</td></tr>
+  </table>
+
+  <h2>Which platforms does it run on, and how does it sync?</h2>
+  <table>
+    <tr><th>App</th><th>Platforms</th><th>Sync</th></tr>
+    <tr><td>AnkiMobile</td><td>iPhone/iPad (paid app). No official Mac app — Mac users run the free, separately-built desktop Anki. Android is covered by the independent AnkiDroid project. Windows/Linux via free desktop Anki.</td><td>Free AnkiWeb cloud sync; some 2025 user reports of Mac-side sync/login errors.</td></tr>
+    <tr><td>Brainscape</td><td>Web, iOS, Android. No official Mac or Windows desktop app found.</td><td>Incremental sync with background downloads.</td></tr>
+    <tr><td>Ebbcard</td><td>iPhone and Mac only — no Android, Web or Windows app.</td><td>Through the user's own iCloud account; no Ebbcard servers see the data.</td></tr>
+    <tr><td>Gizmo</td><td>iOS, Android, and a web app. No official Mac or Windows desktop app found.</td><td>Account-based; sync mechanism not detailed publicly.</td></tr>
+    <tr><td>Knowt</td><td>Web (major browsers), iOS, Android, plus a Chrome extension. No official Mac or Windows desktop app found.</td><td>Not detailed publicly.</td></tr>
+    <tr><td>Mochi</td><td>Mac, Windows, Linux, iOS, Android, and a web app.</td><td>Cross-device sync is a paid (Pro) feature.</td></tr>
+    <tr><td>Noji</td><td>iOS and Android only, per its own site. No Mac, Windows or web version mentioned.</td><td>Not described.</td></tr>
+    <tr><td>Quizlet</td><td>iPhone/iPad, Android. No official Mac or Windows desktop app — desktop use is through the website.</td><td>Not detailed publicly.</td></tr>
+    <tr><td>RemNote</td><td>Web, official Mac/Windows/Linux desktop apps, iOS, Android.</td><td>Cloud-first; the desktop app supports a more reliable offline/local-only mode that merges on reconnect.</td></tr>
+  </table>
+
+  <h2>When did it launch, and when did it last change significantly?</h2>
+  <table>
+    <tr><th>App</th><th>Launched</th><th>Most recent significant change</th></tr>
+    <tr><td>AnkiMobile</td><td>2010-05-27.</td><td>No single redesign; version numbers now track desktop Anki's "year.month" release cadence (e.g. aligning with desktop FSRS6 in 25.07).</td></tr>
+    <tr><td>Brainscape</td><td>Its iOS app dates to 2010; the company's founding year is given as either 2010 or 2011 across sources.</td><td>A full rewrite starting October 2021 ("the new Brainscape"): Web and mobile rebuilt in React/React Native, a new Explore page, and a 10-question study-round format. No comparable overhaul since.</td></tr>
+    <tr><td>Ebbcard</td><td>Submitted for App Store review in December 2026; not yet available.</td><td>N/A — first release.</td></tr>
+    <tr><td>Gizmo</td><td>2022-02-17.</td><td>Updated frequently (current version shipped 2026-12-15), but we found no announcement of a specific major redesign.</td></tr>
+    <tr><td>Knowt</td><td>Launched 2019-07-20 per Product Hunt; its App Store listing shows 2023-10, for reasons we couldn't confirm (possibly a relaunch or new App ID).</td><td>No specific redesign date found.</td></tr>
+    <tr><td>Mochi</td><td>Web/desktop version launched 2019-10-08; mobile followed 2021-03-04 (two separate Product Hunt launches, not conflicting records, as earlier research had assumed).</td><td>Limited public information — a small, independently-developed product. Only routine version updates found, no announced major redesign.</td></tr>
+    <tr><td>Noji</td><td>Launched around June 2021 as "Anki Pro" (no official record found; third-party sources only).</td><td>Rebranded from "Anki Pro" to "Noji" on 2026-06-02, described by the vendor only as "a brand refresh," with no stated reason. No major 2026 UI/feature overhaul found.</td></tr>
+    <tr><td>Quizlet</td><td>Company founded 2005; publicly launched January 2007.</td><td>A full visual/interaction redesign in August 2016. A 2025-08 "AI-driven" overhaul was reported by a third party (moving some free features behind a paywall), but we couldn't confirm this directly with Quizlet.</td></tr>
+    <tr><td>RemNote</td><td>Company founded 2020; v1 launched January 2021 per Product Hunt, mobile apps followed January 2023.</td><td>A "1.4 Redesign Update" in September 2021; since then, continuous incremental additions (AI features and FSRS in 2023–24, a new home screen and PDF reader in 2025) rather than a single overhaul.</td></tr>
+  </table>
+
+  <h2>What we couldn't verify</h2>
+  <ul>
+    <li>Several vendors' official pricing pages or App Store listings blocked automated access during this research; where we used third-party aggregator data instead, we noted it inline. Check the vendor's own page before deciding anything based on a number here.</li>
+    <li>Some price points (annual totals, lifetime pricing, and in-app-purchase vs. web pricing) were inconsistent across sources for RemNote, Gizmo, Mochi and Brainscape; we reported what we found rather than picking one.</li>
+    <li>We did not independently test every import/export claim ourselves — most compatibility findings come from vendor documentation and user/forum reports, which may be outdated or already fixed.</li>
+  </ul>
+
+  <p style="margin-top:40px"><a class="back-to-posts" href="/posts/">← All posts</a></p>
+</main>
+
+<footer>
+  <div class="wrap"><a href="/posts/">Posts</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a> · © 2026 Ebbcard</div>
+</footer>
+
+<script src="/js/theme.js"></script>
+</body>
+</html>
