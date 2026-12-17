@@ -207,7 +207,14 @@ main.comparison{
 
 /* Cost section: a price table, then one card per app (free vs paid). */
 .cost-section .table-scroll{overflow-x:auto; margin:20px 0 8px}
-.cost-table{min-width:720px; margin:0 !important}
+.cost-table{min-width:560px; margin:0 !important}
+.cost-table td.free{min-width:210px}
+.cost-table td.free b{display:block; margin-bottom:3px; font-weight:650}
+.cost-table .free-yes{color:#16a34a}
+.cost-table .free-part{color:#d97706}
+.cost-table .free-no{color:var(--muted)}
+:root[data-theme="dark"] .cost-table .free-yes{color:#4ade80}
+:root[data-theme="dark"] .cost-table .free-part{color:#fbbf24}
 .cost-table td,.cost-table th{font-size:14px; line-height:1.45}
 .cost-table td.num{font-weight:650; color:var(--ink); min-width:96px}
 .cost-table td.num small{display:block; font-weight:400; color:var(--muted); font-size:13px; margin-top:2px}
@@ -228,3 +235,43 @@ main.comparison{
   .cost-cols{grid-template-columns:1fr; gap:12px}
   .cost-card{padding:18px 16px 14px}
 }
+.cost-table ul.opts{list-style:none; margin:0; padding:0}
+.cost-table ul.opts li{margin:0 0 5px; font-size:14px; line-height:1.4}
+.cost-table ul.opts li:last-child{margin-bottom:0}
+.cost-table ul.opts span{display:block; font-size:12px; font-weight:650; color:var(--muted)}
+
+/* Matrices: .apkg support and free-plan features */
+.vh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.matrix{margin:0 !important; font-size:14px}
+.matrix th,.matrix td{text-align:center; vertical-align:middle; padding:9px 8px}
+.matrix thead th{font-size:12.5px; line-height:1.3; font-weight:650}
+.matrix tbody th{text-align:left; white-space:nowrap}
+.apkg-table{min-width:780px}
+.free-table{min-width:820px}
+.matrix td.m{font-size:17px; line-height:1; cursor:default}
+.m-full{color:#16a34a} .m-part{color:#d97706} .m-none{color:var(--muted); opacity:.7} .m-unk{color:var(--muted)} .m-paid{color:#6366f1; font-weight:700}
+:root[data-theme="dark"] .m-full{color:#4ade80}
+:root[data-theme="dark"] .m-part{color:#fbbf24}
+:root[data-theme="dark"] .m-paid{color:#a5b4fc}
+.matrix td.m-paid span[aria-hidden]{font-size:14px; font-weight:700}
+.matrix td.score{min-width:84px; text-align:left; position:relative}
+.matrix td.score b{font-size:17px; color:var(--ink)}
+.matrix td.score span{color:var(--muted); font-size:13px; margin-left:1px}
+.matrix td.score i{display:block; height:4px; border-radius:2px; margin-top:5px; background:linear-gradient(90deg,var(--accent) var(--w),var(--line) var(--w))}
+.matrix td.onfree,.matrix td.plat,.matrix td.span-note{text-align:left; font-size:13px; line-height:1.4; color:var(--muted)}
+.matrix td.plat{min-width:150px}
+.legend-line{font-size:13px; color:var(--muted); margin:8px 0 18px}
+.legend-line span{margin:0 3px 0 10px; font-size:15px}
+.legend-line span:first-child{margin-left:0}
+.score-why{border:1px solid var(--line); border-radius:14px; padding:12px 16px; background:var(--surface); margin:0 0 8px}
+.score-why summary{cursor:pointer; font-weight:650}
+.score-why p{font-size:14px; color:var(--muted); margin:12px 0}
+.score-why ul{padding-left:18px; margin:0}
+.score-why li{font-size:14.5px; line-height:1.55; margin:0 0 10px}
+.score-why .src{font-size:13px; color:var(--muted)}
+.checked-on{font-size:12.5px; color:var(--muted); margin:-6px 0 22px}
+.legend-line + .checked-on{margin-top:-12px}
+.score-note{font-size:14px; color:var(--muted); border-left:3px solid var(--accent); padding:2px 0 2px 12px; margin:0 0 18px}
+.about-comparison{margin:36px 0 8px; padding:16px 18px; border:1px solid var(--line); border-radius:14px; background:var(--surface)}
+.about-comparison p{font-size:13.5px; line-height:1.6; color:var(--muted); margin:0}
+.about-comparison b{color:var(--ink)}
