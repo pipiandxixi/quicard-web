@@ -349,7 +349,9 @@ svg#curve .dot{fill:var(--accent)}
 .price .plat{color:var(--muted); font-weight:600; font-size:15px; margin:0 0 6px}
 .price .amt{font-size:52px; font-weight:700; letter-spacing:-.04em; line-height:1; margin:0}
 .price .per{color:var(--muted); font-size:16px; margin:6px 0 0}
-.price .checks{margin-top:22px}
+.price .checks{margin-top:22px; gap:14px}
+.price .checks b{display:block; font-weight:600}
+.price .checks span{display:block; color:var(--muted); font-size:14px; line-height:1.45; margin-top:2px}
 .price .req{color:var(--muted); font-size:14px; margin:22px 0 0; padding-top:16px; border-top:1px solid var(--line)}
 .after-price{text-align:center; margin:36px 0 0; color:var(--muted)}
 @media (max-width:720px){ .prices{grid-template-columns:1fr} }
@@ -552,20 +554,24 @@ footer a:hover{color:var(--ink)}
           <p class="amt">$4.99</p>
           <p class="per">One-time purchase</p>
           <ul class="checks">
-            <li>Every feature, including iCloud sync</li>
-            <li>Import and export .apkg decks</li>
-            <li>Make cards from photos and notes</li>
+            <li><b>Opens your .apkg decks as they were made</b><span>Basic, Cloze and Image Occlusion cards, and custom templates with their own styling, plus pictures, audio and review progress. Export back to .apkg any time.</span></li>
+            <li><b>All your cards and progress, on every device</b><span>Every card, picture and review stays in step between your iPhone and Mac.</span></li>
+            <li><b>No account, no sign-in</b><span>Open it and start studying. There is nothing to register.</span></li>
+            <li><b>Text recognition and read-aloud on your device</b><span>Pull text out of photos and hear a question read out, all on your iPhone. Your cards are never uploaded.</span></li>
+            <li><b>Make cards from photos</b><span>Crop, erase what you want to be asked, and keep the recognized text.</span></li>
           </ul>
-          <p class="req">iOS 17 or later</p>
+          <p class="req">iOS 17 or later. Card translation on iOS 18 or later.</p>
         </div>
         <div class="price">
           <p class="plat">Mac</p>
           <p class="amt">Free</p>
           <p class="per">No purchase needed</p>
           <ul class="checks">
-            <li>Syncs with your iPhone through iCloud</li>
-            <li>Study, browse and edit whole decks</li>
-            <li>Import and export .apkg decks</li>
+            <li><b>Opens your .apkg decks as they were made</b><span>The same card engine as iPhone: standard and custom templates, media and review progress. Export back to .apkg any time.</span></li>
+            <li><b>All your cards and progress, on every device</b><span>Pick up on your Mac exactly where you left off on your iPhone.</span></li>
+            <li><b>No account, no sign-in</b><span>Open it and start studying. There is nothing to register.</span></li>
+            <li><b>Text recognition on your Mac</b><span>Copy the text out of a screenshot or photo without uploading it.</span></li>
+            <li><b>Study, browse and edit whole decks</b><span>A full-size window for big edits and long sessions.</span></li>
           </ul>
           <p class="req">macOS 14 or later</p>
         </div>
