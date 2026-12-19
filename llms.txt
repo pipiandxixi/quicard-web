@@ -9,6 +9,7 @@ What Ebbcard does not do: it has no AI card generation, no editor for designing 
 - [Home](https://ebbcard.com/): features, pricing and FAQ
 - [About](https://ebbcard.com/about/): how Ebbcard is built and verified (.apkg fidelity, FSRS-6/SM-2 testing, privacy and editorial standards)
 - [Full reference (Markdown)](https://ebbcard.com/llms-full.txt): single-file summary of specs, pricing, .apkg comparison table and FAQ
+- [FSRS vs. SM-2 deep dive](https://ebbcard.com/posts/fsrs-vs-sm2/): how FSRS-6 and Anki's SM-2 schedule flashcards, DSR memory model, 350M-review srs-benchmark numbers, desired retention, interval fuzz, and how Ebbcard verifies both against Anki
 - [Flashcard app comparison (2027)](https://ebbcard.com/posts/flashcard-apps-compared/): nine flashcard apps compared on shared-deck (.apkg) support, free plans and paid prices, checked December 17, 2026. Written by the Ebbcard team; Ebbcard is one of the nine apps.
 - [How to use Ebbcard](https://ebbcard.com/how-to/): step-by-step guides with screenshots and short videos: open a shared .apkg deck, import a CSV spreadsheet, make cards with pictures and sound, read text from photos, cover diagram labels, study and plan, export and sync
 - [Posts](https://ebbcard.com/posts/)

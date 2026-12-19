@@ -56,6 +56,7 @@ Full methodology and primary-source citations: https://ebbcard.com/posts/flashca
 
 - Home: https://ebbcard.com/
 - About & Engineering Verification: https://ebbcard.com/about/
+- FSRS vs. SM-2 Deep Dive: https://ebbcard.com/posts/fsrs-vs-sm2/
 - 9 Flashcard Apps Compared (2027): https://ebbcard.com/posts/flashcard-apps-compared/
 - How to Use Ebbcard (7 guides with screenshots & videos): https://ebbcard.com/how-to/
 - Posts: https://ebbcard.com/posts/
