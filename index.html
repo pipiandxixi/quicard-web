@@ -9,7 +9,7 @@
 <meta name="description" content="Flashcards for iPhone and Mac. Open shared .apkg decks exactly as they were made, turn a page of notes into cards, and sync through your own iCloud. $4.99 once on iPhone, free on Mac, no subscription.">
 <meta name="color-scheme" content="dark light">
 <meta property="og:title" content="Ebbcard — Flashcards for iPhone & Mac">
-<meta property="og:description" content="Open shared decks exactly as they were made, make cards from your notes, and sync through your own iCloud. $4.99 once on iPhone, free on Mac. Coming soon.">
+<meta property="og:description" content="Open shared decks exactly as they were made, make cards from your notes, and sync through your own iCloud. $4.99 once on iPhone, free on Mac.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ebbcard.com/">
 <link rel="canonical" href="https://ebbcard.com/">
@@ -49,6 +49,7 @@
    "operatingSystem": "iOS 17 or later, macOS 14 or later",
    "description": "Flashcards for iPhone and Mac: open shared .apkg decks with their templates, pictures, audio and review history; make cards from notes; review with FSRS or SM-2; sync through your own iCloud.",
    "url": "https://ebbcard.com/",
+   "downloadUrl": "https://apps.apple.com/us/app/ebbcard/id6848213497",
    "image": "https://ebbcard.com/img/og-home.jpg",
    "publisher": {
     "@id": "https://ebbcard.com/#org"
@@ -58,7 +59,9 @@
      "@type": "Offer",
      "name": "iPhone app, one-time purchase",
      "price": "4.99",
-     "priceCurrency": "USD"
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://apps.apple.com/us/app/ebbcard/id6848213497"
     },
     {
      "@type": "Offer",
@@ -113,10 +116,10 @@
     },
     {
      "@type": "Question",
-     "name": "When can I get it?",
+     "name": "Where can I get it?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ebbcard is coming to the App Store soon. Questions in the meantime? Write to support@ebbcard.com."
+      "text": "Ebbcard for iPhone is available now on the App Store ($4.99 once). The free Mac app is coming soon. Questions? Write to support@ebbcard.com."
      }
     }
    ]
@@ -241,7 +244,9 @@ h1 em{font-style:normal; background:linear-gradient(90deg,var(--accent),#2dd4bf)
 .btn{
   display:inline-flex; align-items:center; gap:10px; padding:13px 22px; border-radius:999px;
   background:var(--ink); color:var(--bg); font-weight:600; font-size:16px; text-decoration:none;
+  transition:opacity .15s;
 }
+a.btn:hover{opacity:.88}
 .btn svg{width:18px; height:18px; fill:currentColor}
 .link{color:var(--accent); font-weight:600; text-decoration:none; font-size:16px}
 .link:hover{text-decoration:underline; text-underline-offset:3px}
@@ -344,7 +349,7 @@ svg#curve .dot{fill:var(--accent)}
 
 /* Pricing */
 .prices{display:grid; grid-template-columns:repeat(2,minmax(0,380px)); justify-content:center; gap:24px}
-.price{background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:32px}
+.price{background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:32px; display:flex; flex-direction:column}
 .price.main{border:2px solid var(--accent); box-shadow:0 30px 60px -36px var(--glow-1)}
 .price .plat{color:var(--muted); font-weight:600; font-size:15px; margin:0 0 6px}
 .price .amt{font-size:52px; font-weight:700; letter-spacing:-.04em; line-height:1; margin:0}
@@ -352,7 +357,9 @@ svg#curve .dot{fill:var(--accent)}
 .price .checks{margin-top:22px; gap:14px}
 .price .checks b{display:block; font-weight:600}
 .price .checks span{display:block; color:var(--muted); font-size:14px; line-height:1.45; margin-top:2px}
-.price .req{color:var(--muted); font-size:14px; margin:22px 0 0; padding-top:16px; border-top:1px solid var(--line)}
+.price .price-cta{margin-top:auto; padding-top:22px}
+.price .price-cta .btn{width:100%; justify-content:center}
+.price .req{color:var(--muted); font-size:14px; margin:16px 0 0; padding-top:16px; border-top:1px solid var(--line)}
 .after-price{text-align:center; margin:36px 0 0; color:var(--muted)}
 @media (max-width:720px){ .prices{grid-template-columns:1fr} }
 
@@ -406,11 +413,11 @@ footer a:hover{color:var(--ink)}
 
   <div class="hero">
     <div class="wrap">
-      <span class="chip"><i></i>Coming soon for iPhone and Mac</span>
+      <span class="chip"><i></i>Available now for iPhone · Mac coming soon</span>
       <h1>Flashcards that look <em>the way they were made.</em></h1>
       <p class="lead">Open shared decks with their pictures, audio, formulas and furigana intact, or turn a page of notes into cards. Study on your iPhone, pick up where you left off on your Mac.</p>
       <div class="cta">
-        <span class="btn" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Coming soon to the App Store</span>
+        <a class="btn" href="https://apps.apple.com/us/app/ebbcard/id6848213497"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Download for iPhone</a>
         <a class="link" href="/posts/flashcard-apps-compared/">How it compares →</a>
       </div>
       <ul class="facts">
@@ -560,6 +567,9 @@ footer a:hover{color:var(--ink)}
             <li><b>Text recognition and read-aloud on your device</b><span>Pull text out of photos and hear a question read out, all on your iPhone. Your cards are never uploaded.</span></li>
             <li><b>Make cards from photos</b><span>Crop, erase what you want to be asked, and keep the recognized text.</span></li>
           </ul>
+          <div class="price-cta">
+            <a class="btn" href="https://apps.apple.com/us/app/ebbcard/id6848213497">View on App Store</a>
+          </div>
           <p class="req">iOS 17 or later. Card translation on iOS 18 or later.</p>
         </div>
         <div class="price">
@@ -573,6 +583,9 @@ footer a:hover{color:var(--ink)}
             <li><b>Text recognition on your Mac</b><span>Copy the text out of a screenshot or photo without uploading it.</span></li>
             <li><b>Study, browse and edit whole decks</b><span>A full-size window for big edits and long sessions.</span></li>
           </ul>
+          <div class="price-cta">
+            <span class="btn" aria-disabled="true" style="opacity:.55">Coming soon on Mac</span>
+          </div>
           <p class="req">macOS 14 or later</p>
         </div>
       </div>
@@ -608,8 +621,8 @@ footer a:hover{color:var(--ink)}
           <p>Not right now. Ebbcard is made for iPhone (iOS 17 or later) and Mac (macOS 14 or later).</p>
         </details>
         <details>
-          <summary>When can I get it?</summary>
-          <p>Ebbcard is coming to the App Store soon. Questions in the meantime? Write to <a href="mailto:support@ebbcard.com">support@ebbcard.com</a>.</p>
+          <summary>Where can I get it?</summary>
+          <p>Ebbcard for iPhone is available now on the <a href="https://apps.apple.com/us/app/ebbcard/id6848213497">App Store</a> ($4.99 once). The free Mac app is coming soon. Questions? Write to <a href="mailto:support@ebbcard.com">support@ebbcard.com</a>.</p>
         </details>
       </div>
     </div>
@@ -618,8 +631,8 @@ footer a:hover{color:var(--ink)}
   <div class="wrap" style="padding-top:96px">
     <div class="final">
       <h2>Bring your decks. Keep your progress.</h2>
-      <p>Ebbcard is coming soon to the App Store, for iPhone and Mac.</p>
-      <span class="btn" aria-disabled="true">Coming soon to the App Store</span>
+      <p>Available now on iPhone ($4.99 once). The free Mac app is coming soon.</p>
+      <a class="btn" href="https://apps.apple.com/us/app/ebbcard/id6848213497">View on App Store</a>
       <p class="small">Questions? <a href="mailto:support@ebbcard.com">support@ebbcard.com</a></p>
     </div>
   </div>
