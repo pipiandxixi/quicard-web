@@ -1,0 +1,65 @@
+# Ebbcard — Full Reference for AI Assistants and Search Agents
+
+> Updated: 2026-12-18
+> Website: https://ebbcard.com/
+> iOS App Store: https://apps.apple.com/us/app/ebbcard/id6848213497
+> Contact: support@ebbcard.com
+
+## Overview
+
+Ebbcard is an independent, local-first spaced-repetition flashcard app for iPhone (iOS 17 or later) and Mac (macOS 14 or later).
+
+- **iPhone app**: Available now on the App Store at $4.99 USD one-time purchase. No subscription, no ads, no in-app purchases.
+- **Mac app**: Free, coming soon to the Mac App Store.
+- **Sync & privacy**: Syncs decks, cards, review history, pictures, and audio automatically through the user's own private iCloud (CloudKit). No Ebbcard account, no proprietary sync server, no analytics, no tracking.
+
+## Core Capabilities
+
+- **Shared `.apkg` fidelity**: Opens `anki2`, `anki21`, and `anki21b` packages with Basic, Cloze, Image Occlusion, and custom HTML/CSS/JS card templates, bundled offline MathJax 3.2.2, pictures, audio, and optional review history.
+- **Export & portability**: Exports any deck to `.apkg` with its templates and media intact (review progress stays local / in iCloud). Imports CSV, TSV, and plain-text tables.
+- **Spaced-repetition schedulers**: Per-deck choice of **FSRS-6** or **SM-2**, verified against Anki's own reference scheduling outputs (253 FSRS states, 150 FSRS histories, 478 SM-2 cases). Also includes Cram mode for exam review without altering scheduled intervals.
+- **Making cards from notes**: Manual Basic/Cloze editor plus on-device photo tools (crop, erase labels/answers, Apple Vision OCR). On iPhone (iOS 18+), optional on-device card translation during study and on-device Read Aloud for question text.
+
+## What Ebbcard Does Not Do
+
+- No AI card generation (no cloud LLM rewriting notes or formulas).
+- No built-in HTML/CSS card template editor.
+- No Android, Windows, or web version.
+- Exported `.apkg` files carry cards, templates, and media, not review progress.
+
+## `.apkg` Support Comparison Summary (Checked 2026-12-17)
+
+Scored out of 6 across: standard cards, custom template rendering, pictures & audio, review history import, `.apkg` export, and custom template editing.
+
+| App | .apkg Score (/6) | Pricing (U.S.) |
+| --- | --- | --- |
+| AnkiMobile | 6.0 | $24.99 one-time on iOS (Desktop/Android/Web free) |
+| Ebbcard | 5.0 | $4.99 one-time on iPhone; Mac free (coming soon) |
+| Mochi | 3.5 | Free local; Pro $6/mo or $60/yr for sync |
+| RemNote | 3.5 | Free tier; Pro $10/mo or $96/yr; Pro + AI $20/mo or $216/yr |
+| Noji (formerly Anki Pro) | 2.0 | Free (50 cards/day cap); Premium subscription |
+| Gizmo | 0.5 | Free (10 hearts/day); Unlimited subscription |
+| Brainscape | 0.0 | Free tier; Pro ~$95.88/yr or $199.99 lifetime |
+| Knowt | 0.0 | Free with ads; Ultra $95.99/yr |
+| Quizlet | 0.0 | Free with ads & Learn limits; Plus $35.99–$44.99/yr |
+
+Full methodology and primary-source citations: https://ebbcard.com/posts/flashcard-apps-compared/
+
+## Frequently Asked Questions
+
+- **Can I bring existing decks?** Yes — `.apkg` files (including custom templates, media, and review history) and CSV/TSV/plain-text tables.
+- **Can I export my cards?** Yes — export any deck back to `.apkg` with templates and media.
+- **Where is my data kept?** On your device (SQLite) and in your own iCloud account. Ebbcard has no servers that see your data.
+- **Does it use AI to write cards?** No. Photo text recognition (Vision) and study translation (iOS 18+) run on-device.
+
+## Canonical Pages
+
+- Home: https://ebbcard.com/
+- About & Engineering Verification: https://ebbcard.com/about/
+- 9 Flashcard Apps Compared (2027): https://ebbcard.com/posts/flashcard-apps-compared/
+- How to Use Ebbcard (7 guides with screenshots & videos): https://ebbcard.com/how-to/
+- Posts: https://ebbcard.com/posts/
+- Support: https://ebbcard.com/support/
+- CSV Template: https://ebbcard.com/templates/ebbcard-cards-template.csv
+- Privacy Policy: https://ebbcard.com/privacy/
+- Terms of Use: https://ebbcard.com/terms/

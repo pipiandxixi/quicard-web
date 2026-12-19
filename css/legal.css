@@ -34,6 +34,10 @@ a{color:var(--accent)}
 .brand .wm-card{position:relative; display:flex; align-items:center; height:32px; padding:0 9px 1px; border-radius:8px; background:#4f5bd5; color:#fff}
 .brand .wm-card::before{content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit; background:inherit; opacity:.25; transform:translate(3px,-4px) rotate(-7deg)}
 :root[data-theme="dark"] .brand .wm-card{background:#fff; color:#3540c2}
+.right{display:flex; align-items:center; gap:22px}
+.right nav{display:flex; gap:22px}
+.right nav a{text-decoration:none; color:var(--muted); font-size:15px}
+.right nav a:hover,.right nav a[aria-current="page"]{color:var(--ink)}
 .theme{
   width:38px; height:38px; border-radius:50%; border:1px solid var(--line);
   background:var(--surface); color:var(--ink); cursor:pointer;
@@ -43,6 +47,7 @@ a{color:var(--accent)}
 .theme svg{width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
 :root[data-theme="dark"] .theme .moon{display:none}
 :root[data-theme="light"] .theme .sun{display:none}
+@media (max-width:700px){ .right nav{display:none} }
 
 main{padding:48px 0 32px}
 h1{font-size:clamp(28px,4vw,38px); line-height:1.15; letter-spacing:-.02em; margin:0 0 6px}
