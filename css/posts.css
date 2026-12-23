@@ -6,11 +6,6 @@
 body.posts-page{--band:#151821; --glow-1:rgba(99,102,241,.32); --glow-2:rgba(45,212,191,.14)}
 :root[data-theme="light"] body.posts-page{--band:#ffffff; --glow-1:rgba(99,102,241,.2); --glow-2:rgba(45,212,191,.14)}
 .posts-page .bar .wrap{max-width:1120px}
-.posts-page .right{display:flex; align-items:center; gap:22px}
-.posts-page .right nav{display:flex; gap:22px}
-.posts-page .right nav a{color:var(--muted); text-decoration:none; font-size:15px}
-.posts-page .right nav a:hover,.posts-page .right nav a[aria-current]{color:var(--ink)}
-@media (max-width:700px){ .posts-page .right nav{display:none} }
 
 main.posts{padding:0 0 96px; max-width:none}
 .posts-hero{position:relative; overflow:hidden; text-align:center; padding:80px 24px 56px}

@@ -7,7 +7,17 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="description" content="Ebbcard's terms of use: what you can expect from the iPhone and Mac apps, the one-time purchase, your content and decks, and how to contact us.">
-<meta name="color-scheme" content="dark light">
+<meta name="color-scheme" content="light dark">
+<script>
+(function () {
+  var s = null;
+  try { s = localStorage.getItem("ebb-theme"); } catch (e) {}
+  var m = document.querySelector('meta[name="color-scheme"]');
+  if (m) m.content = s === "dark" || s === "light" ? s : "light dark";
+  var dark = s ? s === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+})();
+</script>
 <meta property="og:title" content="Terms of Use — Ebbcard">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ebbcard.com/terms/">
@@ -21,14 +31,6 @@
 <meta name="twitter:title" content="Terms of Use — Ebbcard">
 <meta name="twitter:description" content="Ebbcard's terms of use: what you can expect from the iPhone and Mac apps, the one-time purchase, your content and decks, and how to contact us.">
 <meta name="twitter:image" content="https://ebbcard.com/img/og-home.jpg">
-<script>
-(function () {
-  var saved = null;
-  try { saved = localStorage.getItem("ebb-theme"); } catch (e) {}
-  var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  document.documentElement.dataset.theme = dark ? "dark" : "light";
-})();
-</script>
 <link rel="stylesheet" href="/css/legal.css">
 </head>
 <body>

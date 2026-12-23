@@ -1,20 +1,45 @@
-/* Shared by the legal/support pages. The no-flash "which theme" decision
-   itself stays inline in each page's <head> (must run before first paint);
-   this just wires the toggle button and the system-preference listener,
-   same behavior as index.html's. */
+/* Synchronizes <meta name="color-scheme">, CSS color-scheme, and data-theme
+   across tabs and system preference changes (two-state toggle with system revert). */
 (function () {
   var root = document.documentElement;
+  var meta = document.querySelector('meta[name="color-scheme"]');
+  var mq = matchMedia("(prefers-color-scheme: dark)");
+
+  function getSaved() {
+    try {
+      var v = localStorage.getItem("ebb-theme");
+      return v === "dark" || v === "light" ? v : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function apply(saved) {
+    if (meta) meta.content = saved || "light dark";
+    var resolved = saved || (mq.matches ? "dark" : "light");
+    root.dataset.theme = resolved;
+  }
+
   var btn = document.getElementById("themeBtn");
   if (btn) {
     btn.addEventListener("click", function () {
-      var next = root.dataset.theme === "dark" ? "light" : "dark";
-      root.dataset.theme = next;
-      try { localStorage.setItem("ebb-theme", next); } catch (e) {}
+      var current = root.dataset.theme === "dark" ? "dark" : "light";
+      var target = current === "dark" ? "light" : "dark";
+      var sys = mq.matches ? "dark" : "light";
+      var nextSaved = target === sys ? null : target;
+      try {
+        if (nextSaved) localStorage.setItem("ebb-theme", nextSaved);
+        else localStorage.removeItem("ebb-theme");
+      } catch (e) {}
+      apply(nextSaved);
     });
   }
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function (e) {
-    var saved = null;
-    try { saved = localStorage.getItem("ebb-theme"); } catch (x) {}
-    if (!saved) root.dataset.theme = e.matches ? "dark" : "light";
+
+  mq.addEventListener("change", function () {
+    if (!getSaved()) apply(null);
+  });
+
+  window.addEventListener("storage", function (e) {
+    if (e.key === "ebb-theme" || e.key === null) apply(getSaved());
   });
 })();

@@ -3,14 +3,20 @@
    text page needs. Kept separate so index.html's own inline styles don't
    have to be touched. */
 :root{
+  color-scheme:light dark;
   --bg:#11131a; --surface:#1d1f27; --ink:#e2e2ec; --muted:#9a9cab;
   --accent:#bdc2ff; --accent-ink:#11131a; --line:rgba(255,255,255,.09);
   --glass:rgba(17,19,26,.72);
 }
+:root:has(> head > meta[name="color-scheme"][content="dark"]){color-scheme:dark}
+:root:has(> head > meta[name="color-scheme"][content="light"]){color-scheme:light}
 :root[data-theme="light"]{
   --bg:#f4f5f8; --surface:#ffffff; --ink:#1b1d27; --muted:#5d6070;
   --accent:#4f5bd5; --accent-ink:#ffffff; --line:rgba(0,0,0,.09);
   --glass:rgba(244,245,248,.78);
+}
+@media (prefers-reduced-motion: no-preference){
+  @view-transition{navigation:auto}
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -26,7 +32,8 @@ a{color:var(--accent)}
   background:var(--glass); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
   border-bottom:1px solid var(--line);
 }
-.bar .wrap{max-width:1040px; display:flex; align-items:center; justify-content:space-between; height:64px}
+.bar .wrap{max-width:1040px; display:flex; align-items:center; justify-content:space-between; gap:16px; height:64px}
+.bar .wrap > *{flex-shrink:0; white-space:nowrap}
 /* Brand lockup: app icon + "Ebb" + "card" on a flashcard, with a second card peeking out behind. */
 .brand{display:flex; align-items:center; gap:9px; text-decoration:none; color:var(--ink); font-weight:800; font-size:21px; letter-spacing:-.035em; line-height:1}
 .brand img{width:32px; height:32px; border-radius:8px; display:block}
@@ -34,10 +41,56 @@ a{color:var(--accent)}
 .brand .wm-card{position:relative; display:flex; align-items:center; height:32px; padding:0 9px 1px; border-radius:8px; background:#4f5bd5; color:#fff}
 .brand .wm-card::before{content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit; background:inherit; opacity:.25; transform:translate(3px,-4px) rotate(-7deg)}
 :root[data-theme="dark"] .brand .wm-card{background:#fff; color:#3540c2}
-.right{display:flex; align-items:center; gap:22px}
-.right nav{display:flex; gap:22px}
-.right nav a{text-decoration:none; color:var(--muted); font-size:15px}
-.right nav a:hover,.right nav a[aria-current="page"]{color:var(--ink)}
+.right{display:flex; align-items:center; gap:14px}
+.site-nav{display:flex; align-items:center}
+.menu-button{
+  display:inline-flex; align-items:center; gap:7px; height:38px; padding:0 13px;
+  border-radius:999px; border:1px solid var(--line); background:var(--surface);
+  color:var(--ink); font-family:inherit; font-size:14px; font-weight:600; line-height:1; cursor:pointer;
+  anchor-name:--menu-button;
+}
+.menu-button:hover{border-color:var(--accent)}
+.menu-button svg{width:17px; height:17px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.site-menu{
+  list-style:none; margin:0; padding:8px;
+  position:fixed; inset:auto;
+  inset-block-start:4.5rem;
+  inset-block-start:anchor(--menu-button bottom);
+  inset-inline-end:1rem;
+  inline-size:min(80dvw, 15rem);
+  max-inline-size:calc(100dvw - 2rem);
+  block-size:fit-content;
+  max-block-size:calc(100dvh - 6rem);
+  margin-block-start:.5rem;
+  overflow:auto;
+  border-radius:16px; border:1px solid var(--line);
+  background:var(--surface); color:var(--ink);
+  box-shadow:0 24px 48px -16px rgba(0,0,0,.35);
+}
+@supports not selector(:popover-open){
+  [popover]:not(.\:popover-open){display:none}
+}
+.site-menu li{margin:0}
+.site-menu a{
+  display:block; padding:10px 14px; border-radius:10px;
+  color:var(--muted); text-decoration:none; font-size:15px; font-weight:500;
+}
+.site-menu a:hover,.site-menu a[aria-current="page"]{
+  color:var(--ink); background:color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.site-menu a[aria-current="page"]{font-weight:600}
+.bar.is-measuring .site-menu,.bar.is-measuring .site-menu *{transition:none !important}
+.bar.is-wide .menu-button{display:none}
+.bar.is-wide .site-menu{
+  position:static; display:flex; align-items:center; gap:22px;
+  inline-size:auto; max-inline-size:none; block-size:auto; max-block-size:none;
+  overflow:visible; margin:0; padding:0; border:0; background:transparent; box-shadow:none;
+}
+.bar.is-wide .site-menu::backdrop{display:none}
+.bar.is-wide .site-menu a{padding:4px 0; border-radius:0; background:transparent}
+.bar.is-wide .site-menu a[aria-current="page"]{
+  color:var(--ink); text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:2px;
+}
 .theme{
   width:38px; height:38px; border-radius:50%; border:1px solid var(--line);
   background:var(--surface); color:var(--ink); cursor:pointer;
@@ -47,7 +100,6 @@ a{color:var(--accent)}
 .theme svg{width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
 :root[data-theme="dark"] .theme .moon{display:none}
 :root[data-theme="light"] .theme .sun{display:none}
-@media (max-width:700px){ .right nav{display:none} }
 
 main{padding:48px 0 32px}
 h1{font-size:clamp(28px,4vw,38px); line-height:1.15; letter-spacing:-.02em; margin:0 0 6px}
